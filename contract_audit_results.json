@@ -1,0 +1,58 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "composed_contract_sha256": "5f249037daea94029a38d46cbae80612c58db167105ca35ec3ff4b39b698161e",
+  "receipt": {
+    "schema": "kivrenza.contract-receipt/1",
+    "contract_sha256": "5f249037daea94029a38d46cbae80612c58db167105ca35ec3ff4b39b698161e",
+    "manifest_sha256": "6599ec641e9dd7fd49d6b00674fe06cdf765b1244c573f98f924b0915ff6f7d0",
+    "report_sha256": "a6843b29e9ac035e8a8f37c5dfd540d1126a7e65592c213b99936e2d458e7c46",
+    "preconditions": [
+      "appointment-schema"
+    ],
+    "postconditions": [
+      "comparison-holds",
+      "minimum-observations",
+      "percentile-bound"
+    ]
+  },
+  "work": {
+    "limit": 100,
+    "used": 65,
+    "by_kind": {
+      "observations": 6,
+      "distribution_entries": 5,
+      "fingerprint_parts": 38,
+      "measures": 3,
+      "search_evaluations": 13
+    }
+  },
+  "elapsed_ms": 598.818,
+  "rejections": {
+    "row_floor": {
+      "status": "rejected",
+      "reason": "contract_denied",
+      "denial": "row_count",
+      "contract_stage": "preflight",
+      "rule": "appointment-schema"
+    },
+    "duplicate_key": {
+      "status": "rejected",
+      "reason": "contract_denied",
+      "denial": "unique_key",
+      "contract_stage": "preflight",
+      "rule": "appointment-schema"
+    },
+    "postcondition": {
+      "status": "rejected",
+      "reason": "contract_denied",
+      "denial": "postcondition_failed",
+      "contract_stage": "postcondition",
+      "rule": "comparison-holds"
+    },
+    "budget": {
+      "status": "interrupted",
+      "reason": "work_limit"
+    }
+  }
+}

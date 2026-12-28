@@ -1,0 +1,8 @@
+use "routing.csv"
+effect on_time {
+    outcome delivered
+    exposure new_route
+    adjust by difficulty
+    standardize to sample
+    challenge mix
+}

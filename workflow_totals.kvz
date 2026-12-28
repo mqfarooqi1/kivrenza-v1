@@ -1,0 +1,4 @@
+from "group_totals.csv"
+ask mean, max of total by year
+is 2026 below 2025?
+try up to 10 more at 100

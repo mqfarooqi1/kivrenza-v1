@@ -1,0 +1,12 @@
+take "renewals.csv"
+
+learn renewed {
+    using usage, spending
+    compare models
+    validate over month
+}
+
+explain predictions
+identify important features
+test reliability
+visualise performance

@@ -1,0 +1,138 @@
+{
+  "variables": [
+    {
+      "id": "a-free00",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "a-free01",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "a-free02",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "a-free03",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "a-free04",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "a-free05",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "0",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "x",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "0",
+      "effects": {
+        "demand": "1"
+      }
+    },
+    {
+      "id": "y",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "0",
+      "effects": {
+        "demand": "1"
+      }
+    },
+    {
+      "id": "z",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "0",
+      "effects": {
+        "demand": "1"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "demand",
+      "baseline": "0",
+      "weight": "1",
+      "floor": "2",
+      "require_positive": false
+    }
+  ],
+  "constraints": [
+    {
+      "id": "xy",
+      "coefficients": {
+        "x": "1",
+        "y": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "xz",
+      "coefficients": {
+        "x": "1",
+        "z": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "yz",
+      "coefficients": {
+        "y": "1",
+        "z": "1"
+      },
+      "min": null,
+      "max": "1"
+    }
+  ],
+  "budget": "0",
+  "limits": {
+    "timeout_ms": 120000,
+    "max_nodes": 20000,
+    "max_proof_bytes": 1000000
+  }
+}

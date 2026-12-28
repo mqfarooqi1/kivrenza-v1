@@ -1,0 +1,11 @@
+take "sales.csv"
+derive profit = revenue - cost
+
+simulate {
+    revenue rises 10%
+    cost rises 5%
+}
+
+compare with original
+explain difference
+visualise impact

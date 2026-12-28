@@ -1,0 +1,18 @@
+take "typed.csv"
+expect {
+    order_id is unique
+    amount is money
+    units is integer
+    units between 1 and 100
+    ordered is date
+    contact is email
+}
+on violation {
+    quarantine
+    explain
+    suggest repair
+}
+summarise by region {
+    total = sum(amount)
+}
+reveal

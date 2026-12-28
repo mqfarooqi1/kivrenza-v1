@@ -1,0 +1,3 @@
+define improvement(current, previous) {
+    return (previous - current) / previous
+}

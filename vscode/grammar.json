@@ -1,0 +1,14 @@
+{
+  "scopeName":"source.kivrenza",
+  "patterns":[
+    {"name":"string.quoted.double.kivrenza","begin":"\"","end":"\"|$"},
+    {"name":"comment.line.number-sign.kivrenza","match":"#.*$"},
+    {"name":"entity.name.function.kivrenza","match":"(?:(?<=\\bworld )|(?<=\\bclaim )|(?<=\\beffect ))[A-Za-z_]\\w*"},
+    {"name":"variable.other.kivrenza","match":"\\b[A-Za-z_]\\w*(?=\\s*:)"},
+    {"name":"storage.type.kivrenza","match":"\\b(uncertain|estimate|probability)\\b"},
+    {"name":"support.function.kivrenza","match":"\\b(trim|lower|upper|days_between|mean|median|min|max|sum|p[0-9]{1,2}|p100)\\b"},
+    {"name":"keyword.control.kivrenza","match":"\\b(across|origin|dependencies|expressions|trace|result|fill|with|present|visualise|highlight|unstable|show|evidence|explain|ranking|test|stability|understand|data|discover|structure|duplicates|relationships|assess|quality|findings|suggest|improvements|profile|gap|period|periods|learn|using|models|validate|automatically|predictions|important|features|reliability|performance|observe|over|detect|trend|seasonality|identify|anomalies|forecast|next|months|future|investigate|affects|consider|observed|alternative|assumptions|sensitivity|confidence|uncertainty|safest|risks|achieve|adjust|limit|change|find|smallest|solution|alternatives|simulate|rises|falls|original|difference|impact|unique|on|failure|quarantine|money|integer|email|date|repair|violation|connect|expect|many|one|take|keep|derive|summarise|rank|ascending|descending|import|define|require|let|when|otherwise|reveal|totals|return|explore|within|least|each|from|ask|of|is|below|above|try|more|use|group|by|claim|breakpoint|challenge|removing|retain|reversal|replay|add|up|to|records|at|missing|between|and|measurement|error|allow|removal|budget|world|extends|compare|effect|outcome|exposure|adjust|standardize|sample|mix)\\b"},
+    {"name":"constant.numeric.kivrenza","match":"\\b[0-9]+(\\.[0-9]+)?\\b"},
+    {"name":"keyword.operator.kivrenza","match":"[=<>+*/\\u00b1-]"}
+  ]
+}

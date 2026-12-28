@@ -1,0 +1,8 @@
+take "portfolio.csv"
+summarise by team {
+    revenue = sum(sales)
+    average = mean(sales)
+    volume = sum(units)
+}
+rank revenue descending
+reveal totals

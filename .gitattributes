@@ -1,0 +1,61 @@
+metrics.kvz text eol=lf
+decisions.kvz text eol=lf
+*.vsix binary
+appointments.csv text eol=lf
+rows.kvz text eol=lf
+sales.csv text eol=lf
+sales.kvz text eol=lf
+tickets.csv text eol=lf
+tickets.kvz text eol=lf
+orders.csv text eol=lf
+customers.csv text eol=lf
+orders.kvz text eol=lf
+ranking.kvz text eol=lf
+chart.kvz text eol=lf
+quality.csv text eol=lf
+quality.kvz text eol=lf
+simulate.kvz text eol=lf
+achieve.kvz text eol=lf
+risk.kvz text eol=lf
+investigate.kvz text eol=lf
+reminders.csv text eol=lf
+forecast.kvz text eol=lf
+monthly_sales.csv text eol=lf
+learn.kvz text eol=lf
+churn.csv text eol=lf
+groups.kvz text eol=lf
+later.kvz text eol=lf
+renewals.csv text eol=lf
+profile.kvz text eol=lf
+activity.csv text eol=lf
+scale.kvz text eol=lf
+exchange.kvz text eol=lf
+exchange.csv text eol=lf
+typed.kvz text eol=lf
+typed.csv text eol=lf
+impact.kvz text eol=lf
+precision.kvz text eol=lf
+precision.csv text eol=lf
+portfolio.kvz text eol=lf
+portfolio.csv text eol=lf
+reversal.kvz text eol=lf
+reversal.csv text eol=lf
+reversal.evidence.json -text
+short.kvz text eol=lf
+rates.kvz text eol=lf
+ratios.kvz text eol=lf
+coverage.kvz text eol=lf
+threshold.kvz text eol=lf
+threshold.csv text eol=lf
+retain.kvz text eol=lf
+retain.evidence.json -text
+
+people.kvz text eol=lf
+visits.csv text eol=lf
+people.evidence.json -text
+paired.kvz text eol=lf
+paired.csv text eol=lf
+paired.evidence.json -text
+*.kvz text eol=lf
+*.csv text eol=lf
+LICENSE -text

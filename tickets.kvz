@@ -1,0 +1,11 @@
+take "tickets.csv"
+keep closed is present
+fill team with "Unassigned"
+derive unit = upper(trim(team))
+derive duration = days_between(opened, closed)
+
+summarise by unit {
+    average = mean(duration)
+}
+rank average descending
+reveal

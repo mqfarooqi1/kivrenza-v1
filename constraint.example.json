@@ -1,0 +1,58 @@
+{
+  "variables": [
+    {
+      "id": "enable",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "demand": "0"
+      }
+    },
+    {
+      "id": "quantity",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 1000000,
+      "cost": "1",
+      "effects": {
+        "demand": "1/2"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "demand",
+      "baseline": "-5/2",
+      "weight": "1",
+      "floor": "-100",
+      "require_positive": true
+    }
+  ],
+  "constraints": [
+    {
+      "id": "activation",
+      "coefficients": {
+        "quantity": "1",
+        "enable": "-1000000"
+      },
+      "min": null,
+      "max": "0"
+    },
+    {
+      "id": "redundant",
+      "coefficients": {
+        "quantity": "1"
+      },
+      "min": "0",
+      "max": "1000000"
+    }
+  ],
+  "budget": "6",
+  "limits": {
+    "timeout_ms": 120000,
+    "max_nodes": 20000,
+    "max_proof_bytes": 1000000
+  }
+}

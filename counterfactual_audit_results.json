@@ -1,0 +1,216 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "approval": {
+    "after_sha256": "5d1392dfe72d4be3f7e121c3f7e75a98adf471a337d049cfc42ca66cb8841891",
+    "before_sha256": "55ee93a763c2df8376bb4b5e753966dc87aec27c6f42ba2e8e36ae751e07d5e6",
+    "scenarios": [
+      {
+        "factors": [],
+        "mask": 0,
+        "workflow_sha256": "55ee93a763c2df8376bb4b5e753966dc87aec27c6f42ba2e8e36ae751e07d5e6"
+      },
+      {
+        "factors": [
+          "data"
+        ],
+        "mask": 1,
+        "workflow_sha256": "940f72012d222ee48cc925becb958e960ae3c0f44f11bcca2e8772741f0eb975"
+      },
+      {
+        "factors": [
+          "program"
+        ],
+        "mask": 2,
+        "workflow_sha256": "26b677d5d2005cfc1dc8dab86909b63cc3ae29dc7280093eea9aaaa1edd41b8f"
+      },
+      {
+        "factors": [
+          "data",
+          "program"
+        ],
+        "mask": 3,
+        "workflow_sha256": "5d1392dfe72d4be3f7e121c3f7e75a98adf471a337d049cfc42ca66cb8841891"
+      }
+    ],
+    "schema": "kivrenza.counterfactual-plan/1",
+    "spec": {
+      "factors": [
+        {
+          "assets": [
+            "data.csv"
+          ],
+          "contracts": [],
+          "id": "data"
+        },
+        {
+          "assets": [
+            "source.kvz"
+          ],
+          "contracts": [],
+          "id": "program"
+        }
+      ],
+      "limits": {
+        "max_certificate_bytes": 100000,
+        "timeout_ms": 120000
+      },
+      "target": {
+        "measure": "mean",
+        "stage": "decision"
+      }
+    },
+    "target_query": {
+      "field": "value",
+      "group": "group",
+      "operator": "<",
+      "reference": "A",
+      "target": "B"
+    }
+  },
+  "certificate": {
+    "attribution": {
+      "baseline_holds": true,
+      "baseline_margin": "4",
+      "delta": "-6",
+      "effects": [
+        {
+          "effect": "-2",
+          "factors": [
+            "data"
+          ],
+          "mask": 1
+        },
+        {
+          "effect": "-2",
+          "factors": [
+            "program"
+          ],
+          "mask": 2
+        },
+        {
+          "effect": "-2",
+          "factors": [
+            "data",
+            "program"
+          ],
+          "mask": 3
+        }
+      ],
+      "final_holds": false,
+      "final_margin": "-2",
+      "minimal_flip_sets": [
+        [
+          "data",
+          "program"
+        ]
+      ],
+      "minimum_flip_size": 2,
+      "shapley": {
+        "data": "-3",
+        "program": "-3"
+      },
+      "truth_transition_edges": [
+        {
+          "after_holds": false,
+          "after_mask": 3,
+          "before_holds": true,
+          "before_mask": 1,
+          "factor": "program"
+        },
+        {
+          "after_holds": false,
+          "after_mask": 3,
+          "before_holds": true,
+          "before_mask": 2,
+          "factor": "data"
+        }
+      ]
+    },
+    "experiment_sha256": "11d752bb96e7d6ccecb49af84cb0da1e80dae60d369455b30a1149f8f6a2d72a",
+    "scenarios": [
+      {
+        "claim_sha256": "c20560a98833b8c87364dc0b28a914b9d24a67bb46499af6d133335c3cda510b",
+        "factors": [],
+        "holds": true,
+        "input_sha256": "5b76626ae294c2164c099cb2393966bec889895ae22fba28d89ca899ddef8581",
+        "margin": "4",
+        "mask": 0,
+        "package_sha256": "0b0318f434c1e8bdabdfffec677d7151ef39c2937779f5f1ddbdfe32c1956cad",
+        "values": {
+          "A": "10",
+          "B": "6"
+        },
+        "workflow_sha256": "55ee93a763c2df8376bb4b5e753966dc87aec27c6f42ba2e8e36ae751e07d5e6"
+      },
+      {
+        "claim_sha256": "2ea886392fb5526175e718cff8b5c76a8deb008424295647d6c7007880cfdb03",
+        "factors": [
+          "data"
+        ],
+        "holds": true,
+        "input_sha256": "9db7cabfee4662d755eb4467ea7cc7a8b16a13eb956de4d22ff2a8ff834538e5",
+        "margin": "2",
+        "mask": 1,
+        "package_sha256": "25d6a0b6357f293fe16c10915799d4ab6fcb387351e9bddcbfdc5d5d1552291c",
+        "values": {
+          "A": "10",
+          "B": "8"
+        },
+        "workflow_sha256": "940f72012d222ee48cc925becb958e960ae3c0f44f11bcca2e8772741f0eb975"
+      },
+      {
+        "claim_sha256": "2ea886392fb5526175e718cff8b5c76a8deb008424295647d6c7007880cfdb03",
+        "factors": [
+          "program"
+        ],
+        "holds": true,
+        "input_sha256": "9db7cabfee4662d755eb4467ea7cc7a8b16a13eb956de4d22ff2a8ff834538e5",
+        "margin": "2",
+        "mask": 2,
+        "package_sha256": "569e97bd38366eca016b6933ffeda4af734f92af0b440a5729e50a858fd6e594",
+        "values": {
+          "A": "10",
+          "B": "8"
+        },
+        "workflow_sha256": "26b677d5d2005cfc1dc8dab86909b63cc3ae29dc7280093eea9aaaa1edd41b8f"
+      },
+      {
+        "claim_sha256": "19af56c6b9640dfa66904cc32daed6384208b1504d7853d32fffaac899ec4d62",
+        "factors": [
+          "data",
+          "program"
+        ],
+        "holds": false,
+        "input_sha256": "4d6933c0098922f59e3ac56a98c7c00d35891635cab5786dc28231bbca7bcb07",
+        "margin": "-2",
+        "mask": 3,
+        "package_sha256": "db74763609fe766c045437e8720e25a41420ed1eb09037bbf3fa6ba8bd633396",
+        "values": {
+          "A": "10",
+          "B": "12"
+        },
+        "workflow_sha256": "5d1392dfe72d4be3f7e121c3f7e75a98adf471a337d049cfc42ca66cb8841891"
+      }
+    ],
+    "schema": "kivrenza.counterfactual-certificate/1",
+    "target": {
+      "measure": "mean",
+      "stage": "decision"
+    },
+    "target_query": {
+      "field": "value",
+      "group": "group",
+      "operator": "<",
+      "reference": "A",
+      "target": "B"
+    }
+  },
+  "verification": {
+    "verified": true,
+    "certificate_sha256": "6b96dac53d95e8549f41e2d5d1c229e580a61847ac3874b1546f54de61d312b6",
+    "scenarios": 4
+  },
+  "independent_process_without_interpreter": true,
+  "forged_interaction": "rejected"
+}

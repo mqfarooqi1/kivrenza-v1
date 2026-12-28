@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kivrenza · Playground</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><a class="brand" href="/docs/" target="_blank" rel="noopener" title="Open Kivrenza documentation"><img src="/docs/kivrenza.png" alt="" width="38">Kivrenza</a><span class="muted">/</span> Playground <small>v1.0</small><span class="spacer"></span><span class="local">● &nbsp; Local session</span><button id="theme">Light mode</button><button id="help">Guide</button></header>
+<main>
+<nav aria-label="Examples"></nav>
+<section>
+<article>
+<div class="toolbar"><strong id="filename"></strong><span class="spacer"></span><button id="format">Format</button><button id="reset">Reset</button><button id="save">Save .kvz</button><button id="run">▶ &nbsp; Run</button></div>
+<div class="editor"><pre id="lines"></pre><pre id="paint" aria-hidden="true"></pre><textarea id="code" spellcheck="false" aria-label="Kivrenza program" autocapitalize="off" autocomplete="off" wrap="off"></textarea></div>
+<div id="suggest" hidden></div>
+<div class="foot"><button id="load">＋ Load CSV</button><input type="file" id="file" accept=".csv" hidden><span id="dataset"></span><button id="clear" hidden>Remove</button><span class="spacer"></span><small>Ctrl + Enter</small></div>
+</article>
+<article>
+<div class="toolbar"><button id="visual" class="chosen">Results</button><button id="json">JSON</button><span class="spacer"></span><button id="export">Save report ↓</button></div>
+<div id="status" role="status"></div><div id="result"></div>
+<div class="foot evidence-tools"><button id="save-evidence">Save evidence</button><button id="verify-evidence">Verify evidence</button><input type="file" id="evidence-file" accept=".json" hidden><span id="evidence-status" role="status" aria-live="polite"></span></div>
+</article>
+</section>
+<footer>Kivrenza 1.0 &nbsp; / &nbsp; Python interpreter <span class="spacer"></span>Drop a CSV to analyse it locally</footer>
+</main>
+<dialog><button id="close">Close</button><h2>Using the playground</h2><p>Choose a sample above the editor. Each tab keeps its edits until you reset it or close the page. Save files before leaving.</p><p>Format adjusts indentation without running your program. Press Ctrl + Space for suggestions, or Ctrl + Enter to run. Use ⌘ on Mac. Expand a suggestion with Enter. Press Escape to dismiss.</p><p>Drop one UTF-8 CSV up to 2 MB. Its name replaces the current use path. Match your column names and labels in the code. Removing a file restores the bundled data when the names match.</p><p>Programs run on this computer. The server accepts the bundled CSVs and your selected file only. Reports and evidence can contain original values. Save evidence exports independently checked supported claims; Verify evidence replays it against the current program and CSV. For collections, disclosures and large files use the audit CLI. The examples use synthetic data.</p><p>Bounds: 24,000 characters of code and 12 seconds per run. Use the CLI for larger workloads.</p></dialog>
+</body></html>

@@ -1,0 +1,199 @@
+{
+  "variables": [
+    {
+      "id": "a-enable",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "2",
+      "effects": {
+        "normal": "0",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "q00",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "24",
+        "stress": "12"
+      }
+    },
+    {
+      "id": "q01",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "22",
+        "stress": "11"
+      }
+    },
+    {
+      "id": "q02",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "20",
+        "stress": "10"
+      }
+    },
+    {
+      "id": "q03",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "18",
+        "stress": "9"
+      }
+    },
+    {
+      "id": "q04",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "16",
+        "stress": "8"
+      }
+    },
+    {
+      "id": "q05",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "14",
+        "stress": "7"
+      }
+    },
+    {
+      "id": "q06",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "12",
+        "stress": "6"
+      }
+    },
+    {
+      "id": "q07",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "10",
+        "stress": "5"
+      }
+    },
+    {
+      "id": "q08",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "8",
+        "stress": "4"
+      }
+    },
+    {
+      "id": "q09",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "6",
+        "stress": "3"
+      }
+    },
+    {
+      "id": "q10",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "4",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "q11",
+      "kind": "integer",
+      "lower": 0,
+      "upper": 10,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "1"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "normal",
+      "baseline": "0",
+      "weight": "3/4",
+      "floor": "0",
+      "require_positive": false
+    },
+    {
+      "id": "stress",
+      "baseline": "-1",
+      "weight": "1/4",
+      "floor": "0",
+      "require_positive": false
+    }
+  ],
+  "constraints": [
+    {
+      "id": "setup",
+      "coefficients": {
+        "a-enable": "-10",
+        "q00": "1"
+      },
+      "min": null,
+      "max": "0"
+    },
+    {
+      "id": "capacity",
+      "coefficients": {
+        "q00": "1",
+        "q01": "1",
+        "q02": "1",
+        "q03": "1",
+        "q04": "1",
+        "q05": "1",
+        "q06": "1",
+        "q07": "1",
+        "q08": "1",
+        "q09": "1",
+        "q10": "1",
+        "q11": "1"
+      },
+      "min": null,
+      "max": "10"
+    }
+  ],
+  "budget": "1000",
+  "limits": {
+    "timeout_ms": 120000,
+    "max_nodes": 20000,
+    "max_proof_bytes": 1000000
+  }
+}

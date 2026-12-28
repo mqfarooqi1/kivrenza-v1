@@ -1,0 +1,33 @@
+{
+  "schema": "kivrenza.measurement-workload/1",
+  "costs": {
+    "x": "3",
+    "y": "2"
+  },
+  "profiles": {
+    "morning": [
+      {
+        "x": "1/4",
+        "y": "1",
+        "count": 9
+      },
+      {
+        "x": "1",
+        "y": "1/4",
+        "count": 1
+      }
+    ],
+    "evening": [
+      {
+        "x": "1/4",
+        "y": "1",
+        "count": 1
+      },
+      {
+        "x": "1",
+        "y": "1/4",
+        "count": 9
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+import "rates.kvz"
+
+let reviewed = 18
+let submitted = 24
+let coverage = percent_of(reviewed, submitted)
+reveal coverage

@@ -1,0 +1,157 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "revisions": [
+    {
+      "revision": "cold",
+      "engine_calls": 3,
+      "independent_computation_calls": 3,
+      "full_package_parity": true,
+      "independently_verified": true,
+      "full_run_elapsed_ms": 2180.592,
+      "status": "completed",
+      "reason": "certified",
+      "package_sha256": "c8e40490e814be8a298dd319a3ac349dc214321239f3b725095400cb7c89a9c4",
+      "stages": 3,
+      "generation": 1,
+      "decisions": [
+        {
+          "stage": "original",
+          "action": "computed",
+          "changes": [
+            "new_stage"
+          ]
+        },
+        {
+          "stage": "group-totals",
+          "action": "computed",
+          "changes": [
+            "new_stage"
+          ]
+        },
+        {
+          "stage": "merge",
+          "action": "computed",
+          "changes": [
+            "new_stage"
+          ]
+        }
+      ],
+      "computed": 3,
+      "reused": 0,
+      "elapsed_ms": 2590.896
+    },
+    {
+      "revision": "warm",
+      "engine_calls": 0,
+      "independent_computation_calls": 0,
+      "full_package_parity": true,
+      "independently_verified": true,
+      "full_run_elapsed_ms": 2412.703,
+      "status": "completed",
+      "reason": "certified",
+      "package_sha256": "c8e40490e814be8a298dd319a3ac349dc214321239f3b725095400cb7c89a9c4",
+      "stages": 3,
+      "generation": 2,
+      "decisions": [
+        {
+          "stage": "original",
+          "action": "reused",
+          "changes": []
+        },
+        {
+          "stage": "group-totals",
+          "action": "reused",
+          "changes": []
+        },
+        {
+          "stage": "merge",
+          "action": "reused",
+          "changes": []
+        }
+      ],
+      "computed": 0,
+      "reused": 3,
+      "elapsed_ms": 1.565
+    },
+    {
+      "revision": "early_cutoff",
+      "engine_calls": 1,
+      "independent_computation_calls": 1,
+      "full_package_parity": true,
+      "independently_verified": true,
+      "full_run_elapsed_ms": 2597.881,
+      "status": "completed",
+      "reason": "certified",
+      "package_sha256": "1818a232742e20d1b255755a2b5f065467119e9983769172dab7ee84cfbdc2b8",
+      "stages": 3,
+      "generation": 3,
+      "decisions": [
+        {
+          "stage": "original",
+          "action": "computed",
+          "changes": [
+            "input"
+          ]
+        },
+        {
+          "stage": "group-totals",
+          "action": "reused",
+          "changes": []
+        },
+        {
+          "stage": "merge",
+          "action": "reused",
+          "changes": []
+        }
+      ],
+      "computed": 1,
+      "reused": 2,
+      "elapsed_ms": 921.807
+    },
+    {
+      "revision": "propagating_change",
+      "engine_calls": 3,
+      "independent_computation_calls": 3,
+      "full_package_parity": true,
+      "independently_verified": true,
+      "full_run_elapsed_ms": 2369.479,
+      "status": "completed",
+      "reason": "certified",
+      "package_sha256": "b9a1efaaef20fc9080cf12dac98e0bac214f3de25238758c9b26dcfbef0d5af5",
+      "stages": 3,
+      "generation": 4,
+      "decisions": [
+        {
+          "stage": "original",
+          "action": "computed",
+          "changes": [
+            "input"
+          ]
+        },
+        {
+          "stage": "group-totals",
+          "action": "computed",
+          "changes": [
+            "input"
+          ]
+        },
+        {
+          "stage": "merge",
+          "action": "computed",
+          "changes": [
+            "input"
+          ]
+        }
+      ],
+      "computed": 3,
+      "reused": 0,
+      "elapsed_ms": 2144.514
+    }
+  ],
+  "failed_revision_status": "interrupted",
+  "failed_revision_reason": "stage_work_limit",
+  "rollback_verified": true,
+  "retry_generation": 5,
+  "retry_reused": 3
+}

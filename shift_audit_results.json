@@ -1,0 +1,70 @@
+{
+  "null_check": {
+    "first_crossings": 13,
+    "null_probability": "37/16777216",
+    "observations": 12,
+    "paths": 4096,
+    "single_channel_limit": "1/220"
+  },
+  "scenarios": [
+    {
+      "action": "monitor",
+      "case": "balanced",
+      "first_hits": {},
+      "observations": 240
+    },
+    {
+      "action": "monitor",
+      "case": "brief_change",
+      "first_hits": {},
+      "observations": 34
+    },
+    {
+      "action": "investigate",
+      "case": "both_costlier",
+      "first_hits": {
+        "both_need_second_high": 38,
+        "cost_high": 56
+      },
+      "observations": 70
+    },
+    {
+      "action": "review_order",
+      "case": "favor_y",
+      "first_hits": {
+        "save_y": 190,
+        "second_after_x_high": 130,
+        "second_after_y_low": 130
+      },
+      "observations": 270
+    },
+    {
+      "action": "review_order",
+      "case": "favor_x",
+      "first_hits": {
+        "save_x": 270,
+        "second_after_x_low": 139,
+        "second_after_y_high": 139
+      },
+      "observations": 270
+    },
+    {
+      "action": "review_order",
+      "case": "late_y",
+      "first_hits": {
+        "save_y": 467,
+        "second_after_x_high": 382,
+        "second_after_y_low": 382
+      },
+      "observations": 540
+    },
+    {
+      "action": "investigate",
+      "case": "both_cheaper",
+      "first_hits": {
+        "second_after_y_low": 130
+      },
+      "observations": 130
+    }
+  ]
+}

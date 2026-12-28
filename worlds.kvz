@@ -1,0 +1,15 @@
+# Synthetic daily service demand and capacity
+world baseline {
+    demand : uncertain = 100 +/- 10
+    capacity : estimate = 110
+}
+world expanded extends baseline {
+    capacity : estimate = 120
+}
+world busy_day extends expanded {
+    demand : uncertain = 125 +/- 10
+}
+compare {
+    spare : estimate = capacity - demand
+    covered : probability = spare > 0
+}

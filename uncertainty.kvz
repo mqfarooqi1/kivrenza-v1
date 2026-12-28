@@ -1,0 +1,9 @@
+# Synthetic waits in days. Both estimates share a calibration error.
+offset : uncertain = 0 +/- 2
+before : uncertain = 20 +/- 3
+after : uncertain = 15 +/- 4
+old : estimate = before + offset
+new : estimate = after + offset
+saved : estimate = old - new
+improved : probability = saved > 0
+five_days : probability = saved > 5

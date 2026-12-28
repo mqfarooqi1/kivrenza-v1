@@ -1,0 +1,10 @@
+take "orders.csv"
+connect "customers.csv" by customer_id
+expect many to one
+
+derive profit = revenue - cost
+summarise by country {
+    total = sum(profit)
+}
+rank total descending
+reveal

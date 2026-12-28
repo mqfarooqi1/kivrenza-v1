@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kivrenza — Ask what would change the answer</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="kivrenza.png"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head>
+<body id="home">
+<header><nav><a class="brand" href="#home"><img src="kivrenza.png" alt="">Kivrenza</a>
+<a href="#start">Start</a><a href="#write">Language</a><a href="#examples">Examples</a><a href="#tools">Tools</a>
+<a class="git" href="https://github.com/mqfarooqi1/kivrenza-v1">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="tag"><i></i> Kivrenza 1.0 · PRIVATE PREVIEW</div>
+<h1>Ask what would<br><em>change the answer.</em></h1>
+<p>Write a question about your data. Compare several measures in one pass and find the first observation that would overturn each conclusion.</p>
+<div class="actions"><a class="primary" href="#start">Write your first question →</a><a class="secondary" href="#write">Read the syntax</a></div>
+</div>
+<div class="panel">
+<div class="file"><span>◈ &nbsp; ask.kvz</span><button id="copy">Copy code</button></div>
+<pre id="sample"><b>from</b> <span>"appointments.csv"</span>
+<b>ask</b> mean, median, p90 <b>of</b> days <b>by</b> year
+<b>is</b> 2026 <b>below</b> 2025?
+<b>try up to</b> 10 <b>more at</b> <strong id="value">40</strong></pre>
+<div class="sim">
+<label for="wait">Added wait <output id="days">40 days</output></label>
+<input type="range" min="10" max="70" value="40" id="wait">
+<div class="small">ROWS TO FIRST FAILURE</div><div id="bars" aria-live="polite"></div>
+</div></div></section>
+<section id="start"><div class="tag">01 / QUICK START</div><h2>One file. One question.</h2>
+<div class="grid"><div><h3>Run the example locally</h3><p>Download and extract the source snapshot if you have authorisation under the Kivrenza licence. Open a terminal in the project directory with Python 3.10 or newer. The examples use only the standard library.</p>
+<pre>python kivrenza.py growth.kvz
+python -m kivrenza_play</pre>
+<p>On Windows you can also double-click <code>Start-Kivrenza.cmd</code>. In the playground, choose <b>Ask</b>. Change a measure, then press Ctrl + Enter.</p>
+<a id="play" href="#tools">Playground instructions ↓</a></div>
+<div><h3>Understand the answer</h3><p>The six synthetic waits are 18 and 22 days in 2025, and 8, 10, 12 and 10 days in 2026. For a new 40-day wait, the first failure depends on the measure.</p>
+<table><thead><tr><th>Measure</th><th>2026</th><th>2025</th><th>First failure</th></tr></thead>
+<tbody><tr><td>Mean</td><td>10</td><td>20</td><td>2 rows</td></tr><tr><td>Median</td><td>10</td><td>20</td><td>4 rows</td></tr><tr><td>p90</td><td>11.4</td><td>21.6</td><td>1 row</td></tr></tbody></table>
+<p>Move the slider above to recompute this example locally in JavaScript. Run the .kvz file for the interpreter’s exact report.</p></div></div></section>
+<section id="write"><div class="tag">02 / LANGUAGE</div><h2>A question you can read aloud.</h2>
+<div class="rules">
+<div><code>from "appointments.csv"</code><p>Choose a file relative to the program. Use double quotes around its path.</p></div>
+<div><code>ask mean, median, p90 of days by year</code><p>Choose one or more measures, a numeric column and a grouping column. Also try min, max, sum or p0 through p100.</p></div>
+<div><code>is 2026 below 2025?</code><p>Compare the first group with a fixed reference. Use <b>above</b> for the opposite direction. Quote names with spaces. Equality breaks a strict claim.</p></div>
+<div><code>within clinic at least 2 each</code><p>Optional. Compare the same groups inside each clinic. Flag any clinic with fewer than two records on either side.</p></div>
+<div><code>try up to 10 more at 40</code><p>Optional. Add identical hypothetical observations to the first group. The first failure can be a tie or reversal. The source stays unchanged.</p></div>
+</div>
+<p>Use one question per UTF-8 file and one clause per line. Skip the last line for a simple comparison. Start a separate comment line with #. This is a small, defined grammar. It does not guess the meaning of free text.</p></section>
+<section id="examples"><div class="tag">03 / FIELD GUIDE</div><h2>More ways to test a conclusion.</h2>
+<div class="grid"><div><h3>Trace a source expression</h3><pre>show changes at 2
+trace expressions</pre><p>Open Expression provenance in the playground. Inspect the selected source window, the scalar and function definitions behind it, and exact signed uncertainty coefficients. Shared uncertainty cancels in this example; the result is 10 with zero model standard deviation.</p></div><div><h3>Verify the exact evidence independently</h3><pre>python kivrenza.py expression_history.kvz --provenance trace.json
+python kivrenza_provenance_verify.py trace.json --program expression_history.kvz</pre><p>The separate verifier replays a bounded series model from the original program and imported modules, checking exact rational means and coefficients. A recomputed digest cannot hide a modified claim. This verifies the declared model, not the authenticity of the source.</p></div><div><h3>Verify statistical comparisons</h3><pre>python kivrenza.py ask.kvz --comparison-evidence audit.json
+python kivrenza_audit.py audit.json --program ask.kvz --csv appointments.csv</pre><p>Independently verify exact means, medians, percentiles and bounded insertion breakpoints. The audit command identifies what each evidence format actually verifies.</p></div><div><h3>Collect evidence across analyses</h3><pre>python kivrenza_collection.py pack review.json --manifest collection.manifest.json --input observations=reversal.csv --input question=collection_question.kvz --input model=expression_history.kvz</pre><p>After generating the three evidence files specified in the example manifest, verify every member, shared input fingerprint and declared dependency together. Original inputs remain detached; the collection does not establish computation-to-computation dataflow.</p></div><div><h3>Disclose only approved evidence</h3><pre>python kivrenza_disclosure.py select review.json review.private-key.json review.disclosure.json --member sensitivity</pre><p>First commit a fully verified collection with the owner-only salt key. Give a reviewer the disclosure, selected original inputs and a root obtained through a trusted channel. The audit verifies only disclosed claims and labels withheld members as unverified. It does not anonymise visible evidence.</p></div><div><h3>One portable evidence interface</h3><pre>python kivrenza.py ask.kvz --portable-evidence answer.json
+python kivrenza_audit.py answer.json --program ask.kvz --csv appointments.csv</pre><p>Use Save evidence and Verify evidence in the local playground, or the same export in Python and base R. The original format bytes remain stable for identical inputs, and unsupported reports are never treated as independently verified evidence.</p></div><div><h3>Set a minimum sample</h3><pre>from "threshold.csv"
+ask mean of days by year
+is 2026 below 2025?
+challenge faster by removing up to 2 records
+retain at least 2 records</pre></div><div><h3>Compare Retain and Threshold</h3><p>Requiring two of three target records limits the search to one removal. The best attainable mean is 10, a tie. Without this rule a single remaining record gives 14. Neither result establishes statistical reliability.</p></div><div><h3>When is a tie enough?</h3><p>Open Threshold and change the budget to one record. The best attainable mean is 10, equal to the reference. With two removals the mean rises to 14.</p></div><div><h3>Count the survivors</h3><p>Only one target record remains after the reversal. Decide whether that scenario is plausible before interpreting it. The original CSV stays unchanged.</p></div><div><h3>Check a denominator</h3><pre>define ratio(part, whole) {
+    require whole > 0
+    return part / whole
+}</pre></div><div><h3>Trace a call across files</h3><p>Open Coverage. Eighteen reviewed reports out of 24 gives 75 percent. Set submitted to zero and run again. Follow the error from the main program through rates.kvz to the requirement in ratios.kvz.</p></div><div><h3>Learn from a typo</h3><pre>ask avrage of days by year</pre><p>Try this on line two of Short. AX101 suggests mean and explains the calculation. Replace the word and run again.</p></div><div><h3>When two answers fit</h3><p>Try medan. Both mean and median are one edit away. Choose deliberately. For 2, 3 and 100 the mean is 35 and the median is 3.</p></div><div><h3>Challenge a question</h3><pre>from "reversal.csv"
+ask mean of days by year
+is 2026 below 2025?
+challenge faster by removing up to 2 records</pre></div><div><h3>Try Short in the playground</h3><p>Run the first three lines for a direct answer. Add the last line to see which removal reverses it. The reference stays fixed. A tie is insufficient.</p><pre>python kivrenza.py short.kvz --expand</pre><p>Run this command in the terminal to inspect the full claim without opening the data.</p></div><div><h3>Choose a starting statement</h3><p>Start with from for a question, use for a named claim or effect, or take for a table. Open Reversal to see a claim tested against a fixed reference.</p></div><div><h3>Inspect before running</h3><pre>python kivrenza.py reversal.kvz --inspect</pre><p>See the comparison type and column names without loading the CSV. Use --check to test the actual inputs.</p></div><div><h3>Check a result independently</h3><pre>python kivrenza_verify.py reversal.evidence.json --csv reversal.csv</pre><p>Run this in the repository with Python 3.10 or later. The standalone checker searches for the smallest reversal using the original records.</p></div><div><h3>Prepare evidence locally</h3><pre>python kivrenza.py reversal.kvz --evidence review.json</pre><p>The CSV stays separate by default. Review the labels, means and record numbers before sharing. Together they may reveal individual values.</p></div><div><h3>Which record reverses the claim?</h3><pre>challenge faster {
+    allow removal
+    budget 2 records
+}
+show first reversal
+replay reversal</pre></div><div><h3>Try Reversal</h3><p>The target mean is 9 days. The reference is 10. Omitting the six-day record on a copy raises the target to 10.5. A tie would be insufficient. This test measures sensitivity and leaves the file unchanged.</p></div><div><h3>Share a group calculation</h3><pre>take "portfolio.csv"
+summarise by team {
+    revenue = sum(sales)
+    average = mean(sales)
+    volume = sum(units)
+}
+rank revenue descending
+reveal totals</pre></div><div><h3>Read the choice</h3><p>Open Portfolio. West sold five units across two records. The mean sale is 5.75. Use --performance in the terminal to see why a run used scalar or vector processing.</p></div><div><h3>Try adaptive batches</h3><pre>python benchmark_batch.py</pre><p>Run this in the repository with NumPy installed. The benchmark creates a temporary million-row file and compares full reports. Small examples stay on the exact scalar path.</p></div><div><h3>Inspect the decision</h3><pre>python kivrenza.py exchange.kvz --performance</pre><p>The batches field counts vector reductions and scalar fallbacks for eligible summaries. Filters, including the one in Exchange, use the regular pipeline and leave this field empty.</p></div><div><h3>Where did the cent go?</h3><pre>9007199254740992.01
+-9007199254740992</pre><p>Open Precision. Account A retains 1/100 after cancellation. The two entries average 1/200. Account B sums to exactly zero.</p></div><div><h3>Keep the original digits</h3><p>Use decimal text in CSV. Kivrenza aligns decimal places within each group before accumulating integers. It cannot recover digits lost during an earlier spreadsheet export.</p></div><div><h3>Profile a run</h3><pre>python kivrenza.py impact.kvz --performance</pre><p>The terminal reports phase changes while Kivrenza runs. Read the performance object for elapsed seconds, peak process memory and recommendations. In 0.61, percentile questions reuse one exact rank index per group; inspect rank_index.builds and frequency_index with ask.kvz --performance.</p><h3>Guard an execution</h3><pre>python kivrenza.py ask.kvz --guarded --max-work 1000 --timeout-ms 5000</pre><p>Only completed outcomes include a report. Work limits cover supported CSV comparisons; deadline and report size limits cover trusted local programs. This is not a memory or filesystem sandbox.</p><h3>Approve exact inputs</h3><pre>python kvz_capabilities.py grant ask.kvz --bind appointments.csv=appointments.csv --manifest approved.json</pre><p>Review and independently retain the manifest SHA-256, then call the run subcommand with --trust-sha256 and explicit bindings. Capability execution uses only the approved CSV/module snapshot and returns a read receipt on completion.</p><h3>Require release conditions</h3><pre>python kvz_execution_contract.py seal execution_contract.example.json --manifest approved.json --out contract.json</pre><p>Contracts bind data preconditions, resource ceilings and exact report postconditions to the manifest. Review the printed contract fingerprint before running. Failed conditions return no report.</p><h3>Certify a workflow</h3><p>Use kivrenza-workflow with workflow.example.json to approve a three-stage comparison graph. Each downstream CSV is reconstructed from independently verified claim fields, and the whole package can be verified without running the interpreter.</p></div><div><h3>Compare index settings</h3><pre>python kivrenza.py impact.kvz --performance --index-mib 0</pre><p>Check that the report objects match. Compare SQLite page bytes and peak process memory separately. The tiny example demonstrates the controls. Use larger inputs for timing.</p></div><div><h3>Plan duplicate checks</h3><pre>python kivrenza.py impact.kvz --plan --index-mib 8</pre><p>Use the terminal to preview the two passes. Every distinct key column needs counts before the summary can exclude all duplicates.</p></div><div><h3>Choose temporary storage</h3><pre>python kivrenza.py impact.kvz --index-mib 0</pre><p>Zero moves keys into temporary SQLite on the first insert. The default threshold is 16 MiB for the shared key index. Groups and rejection details use additional memory.</p></div><div><h3>Which regions disappeared?</h3><pre>on violation {
+    quarantine
+    show impact
+}</pre><p>Choose Impact. West loses both records and South loses its only record. Neither region has an accepted total. Missing totals cannot be treated as zero sales.</p></div><div><h3>Plan a larger run</h3><pre>python kivrenza.py impact.kvz --plan</pre><p>Uniqueness needs a first pass to count keys and a second to exclude every duplicate. Row-level checks alone can stream in one pass.</p></div><div><h3>Check orders before grouping</h3><pre>take "typed.csv"
+expect {
+    order_id is unique
+    amount is money
+    units is integer
+    units between 1 and 100
+    ordered is date
+    contact is email
+}
+on violation {
+    quarantine
+    explain
+    suggest repair
+}
+summarise by region {
+    total = sum(amount)
+}
+reveal</pre></div><div><h3>Review four rejected records</h3><p>Open Typed and inspect rejected rows. Record 2 fails four rules. Both copies of order 003 are excluded. Records 1 and 6 contribute 12.60. Remove quarantine to stop on errors. Suggestions never edit the input.</p></div><div><h3>Compare exact amounts</h3><pre>take "exchange.csv"
+keep amount is present
+summarise by account {
+    total = sum(amount)
+    average = mean(amount)
+}
+rank total descending
+reveal totals</pre><p>Open Exchange. Accounts 001 and NA tie at 3/10. The blank amount drops out before grouping, so their averages differ.</p></div>
+<div><h3>Use the result elsewhere</h3><pre>python kivrenza.py exchange.kvz --table</pre><p>The terminal prints UTF-8 CSV. Import all fields as text to preserve identifiers and fractions. Python accepts positional rows or an ordered database cursor. In R, source kivrenza.R and call kivrenza_table("exchange.kvz").</p></div>
+<div><h3>Stream a grouped summary</h3><pre>take "sales.csv"
+
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+    average = mean(profit)
+}
+
+rank total descending
+reveal totals</pre><p>North leads with 1,250 profit from two sales. Change the last line to reveal to inspect rows 1 and 4.</p></div>
+<div><h3>Check the plan</h3><pre>python kivrenza.py scale.kvz --plan</pre><p>Run this in a terminal to preview the strategy without opening the CSV. Sum, mean, min and max can share one pass. Median requires buffering. Playground uploads remain limited to 2 MB.</p></div>
+<div><h3>Understand unfamiliar data</h3><pre>take "activity.csv"
+
+understand data {
+    discover structure
+    detect missing
+    identify duplicates
+    discover relationships
+    detect anomalies
+    assess quality
+}
+
+explain findings
+suggest improvements
+visualise profile
+</pre></div>
+<div><h3>Check a surprising relationship</h3><p>Open Profile. One blank cell leaves this sample 98.33% complete, but a single observation reverses the correlation between visits and orders.</p><p>Select visits to find row 11, then month to see the gap in May. The profiler leaves the original data unchanged.</p></div>
+<div><h3>Test on later months</h3><pre>take "renewals.csv"
+
+learn renewed {
+    using usage, spending
+    compare models
+    validate over month
+}
+
+explain predictions
+identify important features
+test reliability
+visualise performance
+</pre></div>
+<div><h3>Look for changes over time</h3><p>Open Later periods and select December. Predicted renewals were 49.7% while only 25% renewed. The example includes a deliberate change in the final two months.</p><p>Open New customers to keep all records for each customer together instead. Both examples use the same 960 synthetic records.</p></div>
+<div><h3>Learn from examples</h3><pre>take "churn.csv"
+
+learn churn {
+    using age, tenure, spending
+    compare models
+    validate automatically
+}
+
+explain predictions
+identify important features
+test reliability
+visualise performance
+</pre></div>
+<div><h3>Can you trust the probabilities?</h3><p>Open Learn. Logistic regression correctly classified 97 of 119 held-out records. Inspect a row to see which inputs moved its prediction.</p><p>Compare predicted and observed rates. In the lowest band 1 of 41 customers churned, below the model average of 11.2%. The example uses synthetic data.</p></div>
+<div><h3>Forecast monthly revenue</h3><pre>take "monthly_sales.csv"
+observe revenue over month
+
+detect trend
+detect seasonality
+identify anomalies
+
+forecast next 12 months {
+    confidence 95%
+}
+
+explain forecast
+visualise future
+</pre></div>
+<div><h3>Inspect the forecast</h3><p>Open Forecast and select January 2026. The annual trend model projects 1409.26. Its nominal 95% band spans 1379.73 to 1438.79.</p><p>Kivrenza compares four methods on earlier months and reserves later months for calibration. Try 99% to see why 19 historical errors per horizon cannot support that rank.</p></div>
+<div><h3>Investigate a reversal</h3><pre>take "reminders.csv"
+
+investigate reminder affects completed
+consider history
+
+compare observed with alternative
+explain assumptions
+test sensitivity
+visualise evidence
+</pre></div>
+<div><h3>Compare the same mix</h3><p>Open Investigate. The raw gap is -20 percentage points. Giving new and returning users the same weights in both groups changes the gap to +25 points.</p><p>Inspect the group counts, move the bias slider and review the assumptions. The comparison cannot establish that reminders caused completion.</p></div>
+<div><h3>Set a probability target</h3><pre>take "sales.csv"
+derive profit = revenue - cost
+
+achieve profit &gt;= 5000 {
+    confidence 95%
+    uncertainty 800
+    adjust revenue
+    adjust cost
+    limit change to 20%
+}
+
+find safest solution
+explain risks
+visualise uncertainty
+</pre></div>
+<div><h3>How much safety margin?</h3><p>Open Risk. The model assumes a fixed standard deviation of 800 for total profit. The smallest qualifying changes are about 18.54% each. Using the full 20% cap raises the chance of reaching 5000 to 97.26%.</p><p>Try 99% confidence. The required mean exceeds what the inputs can deliver. The model reports the gap.</p></div>
+<div><h3>Work back from a target</h3><pre>take "sales.csv"
+derive profit = revenue - cost
+
+achieve profit &gt;= 5000 {
+    adjust revenue
+    adjust cost
+    limit change to 20%
+}
+
+find smallest change
+explain solution
+visualise alternatives
+</pre></div>
+<div><h3>Compare the alternatives</h3><p>Open Goals. With profit starting at 3520, reaching 5000 requires about a 9.81% increase in revenue and a 9.81% reduction in cost under the smallest maximum change rule.</p><p>Try 7000. The 20% cap limits profit to 6536. The chart shows the best attainable result and the one-input alternatives.</p></div>
+<div><h3>Test a change in assumptions</h3><pre>take "sales.csv"
+derive profit = revenue - cost
+
+simulate {
+    revenue rises 10%
+    cost rises 5%
+}
+
+compare with original
+explain difference
+visualise impact
+</pre></div>
+<div><h3>Trace the difference</h3><p>Open What if in the playground. Profit rises from 3520 to 4161. Select row 2 to see why that sale contributes 150 to the change.</p><p>Change revenue rises to revenue falls and run again. The same six sales remain in the comparison.</p></div>
+<div><h3>Check input quality</h3><pre>take "quality.csv"
+
+expect {
+    customer_id unique
+    age between 0 and 120
+    email present
+    income &gt;= 0
+}
+
+on failure {
+    explain
+    quarantine
+}
+
+reveal
+</pre></div>
+<div><h3>Inspect rejected rows</h3><p>Open Quality. Three records pass. Four others fail seven checks. Expand Inspect rejected rows to see every reason for each row.</p><p>Both copies of the duplicate ID are excluded. Remove quarantine to stop on invalid data. The original file stays unchanged.</p></div>
+<div><h3>Format a program</h3><p>Choose Format in the playground to indent blocks and align typed declarations. Quoted text and comments stay intact. Run again to refresh results.</p></div>
+<div><h3>Check your inputs</h3><pre>python kivrenza.py chart.kvz --check</pre><p>This runs the program against its input files and reports errors without printing the full report. Use --format to preview code without executing it.</p></div>
+<div><h3>Visualise the result</h3><pre>take "sales.csv"
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+}
+rank total descending
+
+visualise total by region
+highlight unstable
+show evidence
+</pre></div>
+<div><h3>Select a bar</h3><p>Open Chart in the playground and select South. Sales 2 and 5 account for its profit of 1150. Select North to see what happens without sale 4.</p><p>The first-place warning checks one missing sale at a time. The other positions can change independently.</p></div>
+<div><h3>Test first place</h3><pre>take "sales.csv"
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+}
+rank total descending
+explain ranking
+test stability
+reveal
+</pre></div>
+<div><h3>Which sale matters most?</h3><p>Open Stability. North leads by 100. Remove sale 4 and South leads by 600. North stays first in four of six single deletions.</p><p>Change descending to ascending to test the lowest total. The report checks first place only.</p></div>
+<div><h3>Connect orders to customers</h3><pre>take "orders.csv"
+connect "customers.csv" by customer_id
+expect many to one
+
+derive profit = revenue - cost
+summarise by country {
+    total = sum(profit)
+}
+rank total descending
+reveal
+</pre></div>
+<div><h3>Check a relationship</h3><p>Open Connect. All four orders match exactly one customer each. Two Australian orders share the same customer. The source and lookup columns show which rows contributed to each total.</p><p>Duplicate customer IDs or missing matches stop the calculation before profit is summed.</p></div>
+<div><h3>Measure completed work</h3><pre>take "tickets.csv"
+keep closed is present
+fill team with "Unassigned"
+derive unit = upper(trim(team))
+derive duration = days_between(opened, closed)
+
+summarise by unit {
+    average = mean(duration)
+}
+rank average descending
+reveal
+</pre></div>
+<div><h3>Account for missing values</h3><p>Open Tickets. Four of five tickets have a closing date. North averages three days, including a ticket that crossed leap day.</p><p>Row 4 has a blank team. The fill step records that replacement. Change Unassigned to Pending and run again to see the new label.</p></div>
+<div><h3>Rank sales by region</h3><pre>take "sales.csv"
+
+keep revenue &gt; 1000
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+    average = mean(profit)
+}
+
+rank total descending
+reveal
+</pre></div>
+<div><h3>Trace a total</h3><p>Open Sales in the playground. Five of six transactions clear the threshold. North leads with 1,250 profit from rows 1 and 4.</p><p>Change the ranking column from total to average. West moves ahead of South. Each result lists the source rows that contributed to it.</p></div>
+<div><h3>Check each row</h3>
+<pre>let target = 10
+each "appointments.csv" {
+    let extra = days - target
+    reveal extra
+    when extra &gt; 0 {
+        reveal "Over target"
+    }
+}</pre></div><div><h3>Change the target</h3><p>Open Rows in the playground. Three of six appointments exceed 10 days. Change the target to 12 and run again. Only two exceed it.</p><p>Use numeric CSV columns with unique names. JSON exports include all input values and results.</p></div>
+<div><h3>Write a function</h3>
+<pre>define percent(rate) {
+    return rate * 100
+}
+let gain = percent(0.29)
+reveal gain</pre><p>Run this in Functions to see 25. Use the bundled metrics.kvz module to reuse the improvement calculation.</p></div>
+<div><h3>Test a decision</h3><pre>gain : uncertain = 25 +/- 15
+confidence : probability = gain &gt; 10
+when confidence &gt; 0.80 {
+    reveal "Proceed"
+} otherwise {
+    reveal "Review"
+}</pre><p>Try 1.0. The probability stays at 84.13% while the decision switches to Review.</p></div>
+<div><h3>Compare competing explanations</h3>
+<pre>from "service.csv"
+ask mean, median of days by year
+is 2026 below 2025?
+explore clinic, shift, channel at least 2 each</pre>
+<p>Explore checks each split independently. Clinic composition contributes -12 days to a change of -11 days. Shift composition contributes zero. Channel lacks sufficient data. These are alternative descriptions of the same records.</p></div>
+<div><h3>Challenge the direction</h3><p>Remove any one record in this example. The overall mean difference still lies between -12.89 and -10.29 days. Some smaller groups fall below the minimum after just one removal.</p><p>Choose Explore in the playground and inspect each split. The JSON report includes exact deletion witnesses. This sensitivity range is not a confidence interval.</p></div>
+<div><h3>When the average hides a reversal</h3>
+<pre>from "clinics.csv"
+ask mean, median of days by year
+is 2026 below 2025?
+within clinic at least 2 each</pre>
+<p>The average falls from 21 days to 10. Both clinics actually get slower. The exact breakdown is +1 day within clinics and -12 days from the change in patient mix.</p></div>
+<div><h3>Read the evidence</h3>
+<p>North goes from 5 to 6 days, South from 25 to 26. The share of visits at North rises from 20% to 80%. The larger share of shorter waits pulls the combined mean down.</p>
+<p>Choose Within in the playground. Raise the minimum to 3 to see why Kivrenza withholds an all-clinic verdict. A minimum count does not guarantee statistical reliability.</p></div>
+<div><h3>Challenge a claim</h3><p>Allow missing observations, measurement error and removals. Kivrenza finds the minimum edit count for two means with the reference fixed.</p>
+<pre>use "sensitivity.csv"
+group by year
+claim faster {
+    mean(days["2026"]) &lt; mean(days["2025"])
+}
+challenge faster {
+    missing between 0 and 22
+    measurement error up to 3
+    allow removal
+    budget 5 records
+}</pre><p>Two edits produce a tie at 20. This is a hypothetical counterexample. It cannot identify actual recording errors.</p></div>
+<div><h3>Carry uncertainty through a calculation</h3><p>Declare independent normal inputs using mean and standard deviation. A name reused twice refers to the same source of uncertainty.</p>
+<pre>before : uncertain = 20 +/- 3
+after : uncertain = 15 +/- 4
+saved : estimate = before - after
+improved : probability = saved &gt; 0</pre>
+<p>The estimated saving is 5 ± 5 days. Given those assumptions, improvement has probability 84.13%. Multiplication requires a deterministic factor.</p>
+<h3>Compare alternative worlds</h3><p>Run <code>worlds.kvz</code>. A child inherits baseline inputs. Change capacity, then compare the probability of meeting demand in each scenario.</p></div>
+<div><h3>Adjust for case mix</h3>
+<pre>use "routing.csv"
+effect on_time {
+    outcome delivered
+    exposure new_route
+    adjust by difficulty
+    standardize to sample
+    challenge mix
+}</pre><p>On synthetic deliveries, the observed gap is −10 percentage points. At equal case mix it becomes +12.5. That association alone cannot establish causation.</p></div>
+<div><h3>Reproduce a challenge</h3><pre>python kivrenza.py challenge.kvz --json &gt; report.json
+python kivrenza.py challenge.kvz --verify report.json</pre><p>Verification recomputes the report using the original source and data. Raw hashes reflect file bytes. Evidence fingerprints compare selected values and counts across row orderings. Neither proves who collected the observations.</p></div></div></section>
+<section id="tools"><div class="tag">04 / WORKFLOWS</div><h2>Choose where you work.</h2>
+<details open><summary>Browser playground</summary><p>Run <code>python -m kivrenza_play</code> and open the printed address. Select Ask, load a UTF-8 CSV up to 2 MB and run. Use JSON to inspect exact fractions. Stop the local server with Ctrl+C. Only use trusted data and programs.</p></details>
+<details><summary>Python and R</summary><pre>import kivrenza
+report = kivrenza.run("ask.kvz")
+print(report["answers"]["median"])</pre><pre>source("kivrenza.R")
+answer &lt;- kivrenza_run("ask.kvz")
+answer[["/answers/median/minimum"]]</pre><p>The R wrapper calls Python. Keep the checkout available for its scripts and examples.</p></details>
+<details><summary>VS Code and editor support</summary><p>Build the extension using <code>python vscode/build.py</code>. Choose Install from VSIX in VS Code, then open a .kvz file. Use Ctrl+Space for suggestions. Static checks do not validate external data.</p></details>
+<details><summary>Data connectors and memory</summary><p>CSV claims stream through a frequency table. Memory grows with the number of distinct values. For experimental Parquet, Arrow, DuckDB and PostgreSQL adapters see the data guide in the repository. Optional drivers are required.</p></details>
+<details><summary>Privacy and scope</summary><p>This guide contains no analytics, remote fonts or uploaded records. The GitHub link opens the public v1.0 source snapshot. Local data stays in the local interpreter. Reports can include original values. Review them before sharing.</p></details>
+</section>
+</main><footer><a class="brand" href="#home"><img src="kivrenza.png" alt="">Kivrenza</a><span>Experimental statistical language · 1.0</span><a href="#home">Back to top ↑</a></footer>
+</body></html>

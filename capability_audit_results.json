@@ -1,0 +1,288 @@
+{
+  "python": "3.14.10",
+  "platform": "Windows",
+  "exact_report_parity": 21,
+  "cases": {
+    "ask.kvz": {
+      "manifest_sha256": "6599ec641e9dd7fd49d6b00674fe06cdf765b1244c573f98f924b0915ff6f7d0",
+      "report_sha256": "a6843b29e9ac035e8a8f37c5dfd540d1126a7e65592c213b99936e2d458e7c46",
+      "dependencies": [
+        {
+          "alias": "appointments.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "appointments.csv": 1
+      }
+    },
+    "within.kvz": {
+      "manifest_sha256": "e31c953dfe87d83f219192bb1572a1ae955aa5a5c7de9af63d892ebb7d9d6a53",
+      "report_sha256": "e2d093efc3349073620081986e34e5baff537d391d7c1472faf2fcd2cae8fdf0",
+      "dependencies": [
+        {
+          "alias": "clinics.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "clinics.csv": 1
+      }
+    },
+    "explore.kvz": {
+      "manifest_sha256": "606241e7b21fa96cc2d39bbb9573573895f7dae33a972e4c4cd5b785632e6ed6",
+      "report_sha256": "362e122417ace9320338e0cb3646c8df6fa443138082ce1a07d6a57ee08a48ba",
+      "dependencies": [
+        {
+          "alias": "service.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "service.csv": 1
+      }
+    },
+    "demo.kvz": {
+      "manifest_sha256": "4f9101822026f83e2c3f95d00079ddcb32b816b4c98d05405f9c735984b0281e",
+      "report_sha256": "f2b1c4bf9ac8fb5e47f43795deace070742b5ecba5a0ba8af97fe5060c451c10",
+      "dependencies": [
+        {
+          "alias": "appointments.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "appointments.csv": 1
+      }
+    },
+    "effect.kvz": {
+      "manifest_sha256": "f92ed5deb1fd914d12c17c09947d0757d18ce933ee4c64b925a26de000919fa5",
+      "report_sha256": "c8d2b333ec3aafa8c1b1535d84bcc4cb1e0297d3945a7ce5f7938c474bb496f8",
+      "dependencies": [
+        {
+          "alias": "routing.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "routing.csv": 1
+      }
+    },
+    "paired.kvz": {
+      "manifest_sha256": "18dfd32b67063372c62008838471a698fc673e21fa80ca56ccf79d4a47dc800a",
+      "report_sha256": "3b74cae8d233890c4064a9fc0cdeee499d29fa2d1ca3768d16a05c5fd92c3138",
+      "dependencies": [
+        {
+          "alias": "paired.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "paired.csv": 1
+      }
+    },
+    "reversal.kvz": {
+      "manifest_sha256": "9ccdeba501423eb0cb94780adcda84211869945f1651ea52f3e22a8a056226c0",
+      "report_sha256": "f434bf3c91db6cffed44425ab3e910bcdd97e884617183581e9bc344101d8611",
+      "dependencies": [
+        {
+          "alias": "reversal.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "reversal.csv": 1
+      }
+    },
+    "retain.kvz": {
+      "manifest_sha256": "ce57f76c595d54d6469af617b5aaa752929a38132dee27977fc900a3d5933279",
+      "report_sha256": "41f04e7cc05488348a14222d5fc3978284a68074d77f9198e0fefb3badb97004",
+      "dependencies": [
+        {
+          "alias": "threshold.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "threshold.csv": 1
+      }
+    },
+    "people.kvz": {
+      "manifest_sha256": "113f8e5d93d29702a474fb01fe70de442dfcb92ca0c3102909ab9055842c03c4",
+      "report_sha256": "1e76a6387b1bce5be631399b31232c0792229fa7fb8cbf4572ff541c8ef2c24a",
+      "dependencies": [
+        {
+          "alias": "visits.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "visits.csv": 1
+      }
+    },
+    "orders.kvz": {
+      "manifest_sha256": "ed0d0a47d9e55b01928dca2baf4fbb4278680fdcbf5472babe5fdcc02e78c8e2",
+      "report_sha256": "cad6e55dc5116273988c1fa85dd7ea9701a38edeaea83f1c08ee82d2880ae3bf",
+      "dependencies": [
+        {
+          "alias": "customers.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        },
+        {
+          "alias": "orders.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "customers.csv": 1,
+        "orders.csv": 1
+      }
+    },
+    "impact.kvz": {
+      "manifest_sha256": "09156b1ff76fd7896a6341f9e9be828dee726ff1d47b626006248270c4ead693",
+      "report_sha256": "a89ab12786af820eef811189df93989dc6fef3fa3ebc16c46a035cca9b1361dd",
+      "dependencies": [
+        {
+          "alias": "typed.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "typed.csv": 2
+      }
+    },
+    "exchange.kvz": {
+      "manifest_sha256": "f22260567ee09030a475fab100c1c8200df18b962cc211856476de32188340f9",
+      "report_sha256": "fe30f3c4e69f2d1ad22668d4f923b0014cacdc3db1f1c7e3c107448566c2a657",
+      "dependencies": [
+        {
+          "alias": "exchange.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "exchange.csv": 1
+      }
+    },
+    "learn.kvz": {
+      "manifest_sha256": "c066b865ed639448bc22b0400e484d9ddb56fe9512dfbe11888490994a14e87b",
+      "report_sha256": "4c7d8cd5be4e6a378a4fb82edb10916d5705aca4a1a315e4fd2e51c859cd4ebd",
+      "dependencies": [
+        {
+          "alias": "churn.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "churn.csv": 1
+      }
+    },
+    "forecast.kvz": {
+      "manifest_sha256": "b1ebddc17760fe83c6452092ad6950d068e4638e729998649f3d99221f12dd0e",
+      "report_sha256": "c6078468fc3ade52941470daf7f3496e7eec45687170a5b9c24bb3ac1f6779e4",
+      "dependencies": [
+        {
+          "alias": "monthly_sales.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "monthly_sales.csv": 1
+      }
+    },
+    "rows.kvz": {
+      "manifest_sha256": "b72c4ea99699d2c01725a1de1f3fdabb02a9e6bf7a12875b813b74fbc8198a4c",
+      "report_sha256": "7f291da7a577ca4673a5d544aba88fadc7945032add4f67a138d2081ed28c55b",
+      "dependencies": [
+        {
+          "alias": "appointments.csv",
+          "operation": "read_csv",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "appointments.csv": 1
+      }
+    },
+    "coverage.kvz": {
+      "manifest_sha256": "2257cc5801cda399302bb1648043ce2b09399ccd4b86a0641042a770f493680b",
+      "report_sha256": "61d0e3ae9f5fcfad3c1dcb27a964fec8d51d95587842cad0edd668aca50997e1",
+      "dependencies": [
+        {
+          "alias": "rates.kvz",
+          "operation": "import_module",
+          "origin": "$program"
+        },
+        {
+          "alias": "ratios.kvz",
+          "operation": "import_module",
+          "origin": "rates.kvz"
+        }
+      ],
+      "reads": {
+        "rates.kvz": 1,
+        "ratios.kvz": 1
+      }
+    },
+    "decisions.kvz": {
+      "manifest_sha256": "8bd27be23c4d67eb8215c6a9e760aa5363f33f0db56352de8cceb53622ad38e6",
+      "report_sha256": "c608bcac8daae589972260eebdec31ddc318ef0a329d935a1b02b8f047a4e099",
+      "dependencies": [
+        {
+          "alias": "metrics.kvz",
+          "operation": "import_module",
+          "origin": "$program"
+        }
+      ],
+      "reads": {
+        "metrics.kvz": 1
+      }
+    },
+    "worlds.kvz": {
+      "manifest_sha256": "9041540e8a53b605f6284ac5bce7f72c58ca6da0d539ee7fb61730d3398eaf0e",
+      "report_sha256": "d64431896e5e60ded1cdb342eaed68d71dc18a5e90e003ca9a8a8e3d669a44fe",
+      "dependencies": [],
+      "reads": {}
+    },
+    "growth.kvz": {
+      "manifest_sha256": "e8ae2cc0f9e09f93c6dcfdc697f710b32a511e9b0e1eb22aaab2e0f7961e506e",
+      "report_sha256": "02ed01c883e0cb38cfa1ec9394bccb8c0b320d41550489ca53dd2397f420b171",
+      "dependencies": [],
+      "reads": {}
+    },
+    "expression_history.kvz": {
+      "manifest_sha256": "c36e683a6f58710768b220e51b21ff914d24e479a0830d7cc04e08471828e54e",
+      "report_sha256": "fe259eefbdc58cfb21313a327bff08d847073c86943a66c6ec82fbd177bd3ca7",
+      "dependencies": [],
+      "reads": {}
+    },
+    "history_window.kvz": {
+      "manifest_sha256": "78c99165e2c5fb66cd3b903e4cc2405460429c8d32ca793f6629692a3b9226ea",
+      "report_sha256": "8327261e62af11cd7fb2a6da32e639f534b0897db6a800a0e90101eb3f7677b0",
+      "dependencies": [],
+      "reads": {}
+    }
+  },
+  "denials": {
+    "no_grant": "missing_grant",
+    "extra_grant": "unused_grant",
+    "changed_program": "manifest_input_mismatch",
+    "changed_data": "manifest_input_mismatch",
+    "wrong_authority": "approval_hash_mismatch"
+  }
+}

@@ -1,0 +1,12 @@
+take "churn.csv"
+
+learn churn {
+    using age, tenure, spending
+    compare models
+    validate automatically
+}
+
+explain predictions
+identify important features
+test reliability
+visualise performance

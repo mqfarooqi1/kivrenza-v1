@@ -1,0 +1,635 @@
+{
+  "synthetic": true,
+  "python": "3.14.10",
+  "allocation": {
+    "model_sha256": "3495c77aae061ddfce3d8b0f0bd5905d2f83da76910bc619ceba10a8dab33330",
+    "certificate_bytes": 27293,
+    "solve_seconds": 0.187061,
+    "verify_seconds": 0.157256,
+    "independent_process_verified": true,
+    "forged_interface_exclusion_rejected": true,
+    "verified": true,
+    "status": "optimal",
+    "certificate_sha256": "1bad3eeb0ebe944bc9f6b5d6edbb1e711a7efb6b1af136cf1ac25d6ab845297b",
+    "winner": {
+      "values": {
+        "a00": 0,
+        "a01": 0,
+        "a02": 0,
+        "a03": 0,
+        "a04": 0,
+        "a05": 0,
+        "a06": 1,
+        "a07": 1,
+        "a08": 1,
+        "a09": 1,
+        "a10": 1,
+        "a11": 1,
+        "b00": 1,
+        "b01": 1,
+        "b02": 1,
+        "b03": 1,
+        "b04": 1,
+        "b05": 1,
+        "b06": 0,
+        "b07": 0,
+        "b08": 0,
+        "b09": 0,
+        "b10": 0,
+        "b11": 0
+      },
+      "cost": "12",
+      "margins": {
+        "normal": "12",
+        "stress": "12"
+      },
+      "maximin": "12",
+      "expected_margin": "12"
+    },
+    "summary": {
+      "assignments": 16777216,
+      "components": 12,
+      "component_stats": [
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        }
+      ],
+      "composition_stats": [
+        {
+          "pairs": 3,
+          "frontier": 3,
+          "over_budget": 0
+        },
+        {
+          "pairs": 9,
+          "frontier": 6,
+          "over_budget": 0
+        },
+        {
+          "pairs": 18,
+          "frontier": 10,
+          "over_budget": 0
+        },
+        {
+          "pairs": 30,
+          "frontier": 15,
+          "over_budget": 0
+        },
+        {
+          "pairs": 45,
+          "frontier": 21,
+          "over_budget": 0
+        },
+        {
+          "pairs": 63,
+          "frontier": 28,
+          "over_budget": 0
+        },
+        {
+          "pairs": 84,
+          "frontier": 36,
+          "over_budget": 0
+        },
+        {
+          "pairs": 108,
+          "frontier": 45,
+          "over_budget": 0
+        },
+        {
+          "pairs": 135,
+          "frontier": 55,
+          "over_budget": 0
+        },
+        {
+          "pairs": 165,
+          "frontier": 66,
+          "over_budget": 0
+        },
+        {
+          "pairs": 198,
+          "frontier": 78,
+          "over_budget": 0
+        },
+        {
+          "pairs": 234,
+          "frontier": 91,
+          "over_budget": 0
+        }
+      ],
+      "local_proof_nodes": 84,
+      "composition_pairs": 1092,
+      "work_records": 1176,
+      "final_frontier": 91
+    }
+  },
+  "extended_allocation": {
+    "model_sha256": "c869acbd9aa97269ea1cae104c6d62e56065b92b2c8eed9dcba0c9e2e4a4b7ea",
+    "certificate_bytes": 108078,
+    "solve_seconds": 0.474599,
+    "verify_seconds": 0.368077,
+    "independent_process_verified": true,
+    "forged_interface_exclusion_rejected": true,
+    "verified": true,
+    "status": "optimal",
+    "certificate_sha256": "792855c701abc7d12067fccb380e758f6af2884ade1011ee4291b457e06d5f0a",
+    "winner": {
+      "values": {
+        "a00": 0,
+        "a01": 0,
+        "a02": 0,
+        "a03": 0,
+        "a04": 0,
+        "a05": 0,
+        "a06": 1,
+        "a07": 1,
+        "a08": 1,
+        "a09": 1,
+        "a10": 1,
+        "a11": 1,
+        "b00": 1,
+        "b01": 1,
+        "b02": 1,
+        "b03": 1,
+        "b04": 1,
+        "b05": 1,
+        "b06": 0,
+        "b07": 0,
+        "b08": 0,
+        "b09": 0,
+        "b10": 0,
+        "b11": 0,
+        "c00": 1000000,
+        "c01": 1000000,
+        "c02": 1000000,
+        "c03": 1000000,
+        "c04": 1000000,
+        "c05": 1000000,
+        "c06": 1000000,
+        "c07": 1000000
+      },
+      "cost": "12",
+      "margins": {
+        "normal": "20",
+        "stress": "20"
+      },
+      "maximin": "20",
+      "expected_margin": "20"
+    },
+    "summary": {
+      "assignments": 16777350218197762987525270406059524565762182217744777216,
+      "components": 20,
+      "component_stats": [
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        },
+        {
+          "assignments": 1000001,
+          "proof_nodes": 39,
+          "frontier": 1,
+          "covered": 1000001,
+          "ruled_out": 0
+        }
+      ],
+      "composition_stats": [
+        {
+          "pairs": 3,
+          "frontier": 3,
+          "over_budget": 0
+        },
+        {
+          "pairs": 9,
+          "frontier": 6,
+          "over_budget": 0
+        },
+        {
+          "pairs": 18,
+          "frontier": 10,
+          "over_budget": 0
+        },
+        {
+          "pairs": 30,
+          "frontier": 15,
+          "over_budget": 0
+        },
+        {
+          "pairs": 45,
+          "frontier": 21,
+          "over_budget": 0
+        },
+        {
+          "pairs": 63,
+          "frontier": 28,
+          "over_budget": 0
+        },
+        {
+          "pairs": 84,
+          "frontier": 36,
+          "over_budget": 0
+        },
+        {
+          "pairs": 108,
+          "frontier": 45,
+          "over_budget": 0
+        },
+        {
+          "pairs": 135,
+          "frontier": 55,
+          "over_budget": 0
+        },
+        {
+          "pairs": 165,
+          "frontier": 66,
+          "over_budget": 0
+        },
+        {
+          "pairs": 198,
+          "frontier": 78,
+          "over_budget": 0
+        },
+        {
+          "pairs": 234,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        },
+        {
+          "pairs": 91,
+          "frontier": 91,
+          "over_budget": 0
+        }
+      ],
+      "local_proof_nodes": 396,
+      "composition_pairs": 1820,
+      "work_records": 2216,
+      "final_frontier": 91
+    }
+  },
+  "small_comparison": {
+    "model_sha256": "732754ea91dbe96a27d171ae1acd0f3ef3202f67360286b16ddf99335c731f8d",
+    "certificate_bytes": 5772,
+    "solve_seconds": 0.019046,
+    "verify_seconds": 0.017692,
+    "independent_process_verified": true,
+    "forged_interface_exclusion_rejected": true,
+    "verified": true,
+    "status": "optimal",
+    "certificate_sha256": "5005d78312ca724d2dfe6df0c3e9a229e2456ca87d60e166d36b7924554b0817",
+    "winner": {
+      "values": {
+        "a00": 0,
+        "a01": 0,
+        "a02": 0,
+        "a03": 1,
+        "a04": 1,
+        "a05": 1,
+        "b00": 1,
+        "b01": 1,
+        "b02": 1,
+        "b03": 0,
+        "b04": 0,
+        "b05": 0
+      },
+      "cost": "6",
+      "margins": {
+        "normal": "6",
+        "stress": "6"
+      },
+      "maximin": "6",
+      "expected_margin": "6"
+    },
+    "summary": {
+      "assignments": 4096,
+      "components": 6,
+      "component_stats": [
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        },
+        {
+          "assignments": 4,
+          "proof_nodes": 7,
+          "frontier": 3,
+          "covered": 3,
+          "ruled_out": 1
+        }
+      ],
+      "composition_stats": [
+        {
+          "pairs": 3,
+          "frontier": 3,
+          "over_budget": 0
+        },
+        {
+          "pairs": 9,
+          "frontier": 6,
+          "over_budget": 0
+        },
+        {
+          "pairs": 18,
+          "frontier": 10,
+          "over_budget": 0
+        },
+        {
+          "pairs": 30,
+          "frontier": 15,
+          "over_budget": 0
+        },
+        {
+          "pairs": 45,
+          "frontier": 21,
+          "over_budget": 0
+        },
+        {
+          "pairs": 63,
+          "frontier": 28,
+          "over_budget": 0
+        }
+      ],
+      "local_proof_nodes": 42,
+      "composition_pairs": 168,
+      "work_records": 210,
+      "final_frontier": 28
+    },
+    "previous": {
+      "certificate_bytes": 36732,
+      "certificate_nodes": 296,
+      "solve_seconds": 0.360002
+    }
+  }
+}

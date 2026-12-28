@@ -1,0 +1,168 @@
+{
+  "limits": {
+    "timeout_ms": 30000,
+    "max_package_bytes": 100000
+  },
+  "stages": [
+    {
+      "id": "original",
+      "program": "ask.kvz",
+      "input": {
+        "alias": "appointments.csv",
+        "asset": "appointments.csv"
+      },
+      "contract": {
+        "limits": {
+          "timeout_ms": 10000,
+          "max_work": 2000,
+          "max_report_bytes": 100000
+        },
+        "requires": [
+          {
+            "id": "schema",
+            "kind": "csv",
+            "alias": "appointments.csv",
+            "columns": {
+              "year": "integer",
+              "days": "decimal"
+            },
+            "allow_extra": false,
+            "min_rows": 6,
+            "max_rows": 6,
+            "unique": []
+          }
+        ],
+        "ensures": [
+          {
+            "id": "claim-holds",
+            "path": "/result/answers/mean/holds",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-totals",
+      "program": "workflow_totals.kvz",
+      "input": {
+        "alias": "group_totals.csv",
+        "columns": [
+          "year",
+          "total"
+        ],
+        "segments": [
+          {
+            "stage": "original",
+            "path": "/result/answers/mean/values",
+            "fields": [
+              {
+                "key": true
+              },
+              {
+                "path": ""
+              }
+            ]
+          }
+        ]
+      },
+      "contract": {
+        "limits": {
+          "timeout_ms": 10000,
+          "max_work": 2000,
+          "max_report_bytes": 100000
+        },
+        "requires": [
+          {
+            "id": "schema",
+            "kind": "csv",
+            "alias": "group_totals.csv",
+            "columns": {
+              "year": "integer",
+              "total": "decimal"
+            },
+            "allow_extra": false,
+            "min_rows": 2,
+            "max_rows": 2,
+            "unique": []
+          }
+        ],
+        "ensures": [
+          {
+            "id": "claim-holds",
+            "path": "/result/answers/mean/holds",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "merge",
+      "program": "workflow_merge.kvz",
+      "input": {
+        "alias": "stage_values.csv",
+        "columns": [
+          "year",
+          "total"
+        ],
+        "segments": [
+          {
+            "stage": "original",
+            "path": "/result/answers/median/values",
+            "fields": [
+              {
+                "key": true
+              },
+              {
+                "path": ""
+              }
+            ]
+          },
+          {
+            "stage": "group-totals",
+            "path": "/result/answers/mean/values",
+            "fields": [
+              {
+                "key": true
+              },
+              {
+                "path": ""
+              }
+            ]
+          }
+        ]
+      },
+      "contract": {
+        "limits": {
+          "timeout_ms": 10000,
+          "max_work": 2000,
+          "max_report_bytes": 100000
+        },
+        "requires": [
+          {
+            "id": "schema",
+            "kind": "csv",
+            "alias": "stage_values.csv",
+            "columns": {
+              "year": "integer",
+              "total": "decimal"
+            },
+            "allow_extra": false,
+            "min_rows": 4,
+            "max_rows": 4,
+            "unique": []
+          }
+        ],
+        "ensures": [
+          {
+            "id": "claim-holds",
+            "path": "/result/answers/mean/holds",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      }
+    }
+  ]
+}

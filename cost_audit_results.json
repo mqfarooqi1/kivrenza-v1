@@ -1,0 +1,224 @@
+{
+  "enumeration": [
+    {
+      "case": 0,
+      "cost": "355/122",
+      "profiles": 2,
+      "x_share": "1"
+    },
+    {
+      "case": 1,
+      "cost": "4303/1122",
+      "profiles": 3,
+      "x_share": "75/187"
+    },
+    {
+      "case": 2,
+      "cost": "57/50",
+      "profiles": 4,
+      "x_share": "1"
+    },
+    {
+      "case": 3,
+      "cost": "9734/3903",
+      "profiles": 5,
+      "x_share": "683/1301"
+    },
+    {
+      "case": 4,
+      "cost": "121/23",
+      "profiles": 6,
+      "x_share": "0"
+    },
+    {
+      "case": 5,
+      "cost": "55/21",
+      "profiles": 7,
+      "x_share": "0"
+    },
+    {
+      "case": 6,
+      "cost": "53/22",
+      "profiles": 2,
+      "x_share": "0"
+    },
+    {
+      "case": 7,
+      "cost": "701/183",
+      "profiles": 3,
+      "x_share": "0"
+    },
+    {
+      "case": 8,
+      "cost": "179/75",
+      "profiles": 4,
+      "x_share": "0"
+    },
+    {
+      "case": 9,
+      "cost": "285/94",
+      "profiles": 5,
+      "x_share": "1"
+    },
+    {
+      "case": 10,
+      "cost": "415/159",
+      "profiles": 6,
+      "x_share": "1"
+    },
+    {
+      "case": 11,
+      "cost": "9/2",
+      "profiles": 7,
+      "x_share": "0"
+    },
+    {
+      "case": 12,
+      "cost": "153/73",
+      "profiles": 2,
+      "x_share": "0"
+    },
+    {
+      "case": 13,
+      "cost": "359/135",
+      "profiles": 3,
+      "x_share": "1"
+    },
+    {
+      "case": 14,
+      "cost": "74/29",
+      "profiles": 4,
+      "x_share": "0"
+    },
+    {
+      "case": 15,
+      "cost": "24467/4517",
+      "profiles": 5,
+      "x_share": "644/4517"
+    },
+    {
+      "case": 16,
+      "cost": "1867/472",
+      "profiles": 6,
+      "x_share": "21/59"
+    },
+    {
+      "case": 17,
+      "cost": "13/8",
+      "profiles": 7,
+      "x_share": "0"
+    },
+    {
+      "case": 18,
+      "cost": "47/22",
+      "profiles": 2,
+      "x_share": "1"
+    },
+    {
+      "case": 19,
+      "cost": "407/96",
+      "profiles": 3,
+      "x_share": "1"
+    },
+    {
+      "case": 20,
+      "cost": "393/118",
+      "profiles": 4,
+      "x_share": "1"
+    },
+    {
+      "case": 21,
+      "cost": "107/74",
+      "profiles": 5,
+      "x_share": "1"
+    },
+    {
+      "case": 22,
+      "cost": "100/21",
+      "profiles": 6,
+      "x_share": "0"
+    },
+    {
+      "case": 23,
+      "cost": "231683/54666",
+      "profiles": 7,
+      "x_share": "8071/9111"
+    },
+    {
+      "case": 24,
+      "cost": "225/68",
+      "profiles": 2,
+      "x_share": "1"
+    },
+    {
+      "case": 25,
+      "cost": "85/147",
+      "profiles": 3,
+      "x_share": "0"
+    },
+    {
+      "case": 26,
+      "cost": "6505/1464",
+      "profiles": 4,
+      "x_share": "99/244"
+    },
+    {
+      "case": 27,
+      "cost": "667/156",
+      "profiles": 5,
+      "x_share": "0"
+    },
+    {
+      "case": 28,
+      "cost": "612785/107322",
+      "profiles": 6,
+      "x_share": "10341/17887"
+    },
+    {
+      "case": 29,
+      "cost": "229/75",
+      "profiles": 7,
+      "x_share": "0"
+    },
+    {
+      "case": 30,
+      "cost": "77/26",
+      "profiles": 2,
+      "x_share": "1"
+    },
+    {
+      "case": 31,
+      "cost": "350/141",
+      "profiles": 3,
+      "x_share": "1"
+    },
+    {
+      "case": 32,
+      "cost": "57/31",
+      "profiles": 4,
+      "x_share": "0"
+    },
+    {
+      "case": 33,
+      "cost": "253/50",
+      "profiles": 5,
+      "x_share": "0"
+    },
+    {
+      "case": 34,
+      "cost": "52/21",
+      "profiles": 6,
+      "x_share": "0"
+    },
+    {
+      "case": 35,
+      "cost": "115/31",
+      "profiles": 7,
+      "x_share": "0"
+    }
+  ],
+  "replayed": {
+    "abstain": 22,
+    "decide": 86
+  }
+}

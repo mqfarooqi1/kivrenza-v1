@@ -1,0 +1,4 @@
+from "appointments.csv"
+ask mean, median, p90 of days by year
+is 2026 below 2025?
+try up to 10 more at 40

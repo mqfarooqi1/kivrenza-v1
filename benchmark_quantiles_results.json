@@ -1,0 +1,205 @@
+{
+  "python": "3.14.10",
+  "platform": "Windows",
+  "machine": "AMD64",
+  "rows": 20000,
+  "repeats": 3,
+  "source_sha256": {
+    "baseline": "f721e2eab2858d915f522746530fac6d4c3e6d1850d2086568dbfde8b96ebe59",
+    "candidate": "039fd123c3625981813c4f4cc5edfb1166831afdf9dd79768ad0e049034446bd"
+  },
+  "scenarios": {
+    "unique_percentiles": {
+      "measures": 31,
+      "data_sha256": "28bc959aca10cebb3b56862d63a5da03b170fcff6d4cb1441f1c67f00a4feb39",
+      "report_sha256": "9a2d61ab269157e044ab00e5907bb7ff614f357ad3c0f18c75d21155fa1c1e88",
+      "runs": {
+        "baseline": [
+          {
+            "seconds": 3.6817241000244394,
+            "process_peak_bytes": 34664448,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 3.45504799997434,
+            "process_peak_bytes": 34742272,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 3.274122000031639,
+            "process_peak_bytes": 34684928,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          }
+        ],
+        "candidate": [
+          {
+            "seconds": 0.4003977999673225,
+            "process_peak_bytes": 35352576,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 20000,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.2270266999839805
+          },
+          {
+            "seconds": 0.3986177999759093,
+            "process_peak_bytes": 34783232,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 20000,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.222335500002373
+          },
+          {
+            "seconds": 0.37730379996355623,
+            "process_peak_bytes": 35205120,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 20000,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.22365439997520298
+          }
+        ]
+      },
+      "median_seconds": {
+        "baseline": 3.45504799997434,
+        "candidate": 0.3986177999759093
+      },
+      "speedup": 8.667570791327302
+    },
+    "repeated_percentiles": {
+      "measures": 31,
+      "data_sha256": "6e736a11fe616ccc168f0e69b7ffdd13d39d1a8ee4a1316abf2eccf449bf5377",
+      "report_sha256": "de6e2785aa0f7031fbaee4b52e88b05fc4db4dbcbfe46576d88ba22128924b7b",
+      "runs": {
+        "baseline": [
+          {
+            "seconds": 0.06303499999921769,
+            "process_peak_bytes": 30064640,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.06261929997708648,
+            "process_peak_bytes": 30035968,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.05771409999579191,
+            "process_peak_bytes": 29921280,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          }
+        ],
+        "candidate": [
+          {
+            "seconds": 0.05031409999355674,
+            "process_peak_bytes": 29941760,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 62,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.0003986000083386898
+          },
+          {
+            "seconds": 0.05083260004175827,
+            "process_peak_bytes": 30191616,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 62,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.00038680003490298986
+          },
+          {
+            "seconds": 0.0516224000020884,
+            "process_peak_bytes": 30154752,
+            "rank_index": {
+              "builds": 2,
+              "distinct_values": 62,
+              "observations": 20000
+            },
+            "frequency_index_seconds": 0.0003765999572351575
+          }
+        ]
+      },
+      "median_seconds": {
+        "baseline": 0.06261929997708648,
+        "candidate": 0.05083260004175827
+      },
+      "speedup": 1.2318728517849884
+    },
+    "mean_sum_control": {
+      "measures": 2,
+      "data_sha256": "28bc959aca10cebb3b56862d63a5da03b170fcff6d4cb1441f1c67f00a4feb39",
+      "report_sha256": "8404ee2ed3228b24e6b6861a2c3f9b27b2d3041e0821eb075cd20af963ca78c3",
+      "runs": {
+        "baseline": [
+          {
+            "seconds": 0.42494799999985844,
+            "process_peak_bytes": 33943552,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.40806320001138374,
+            "process_peak_bytes": 33890304,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.39732759998878464,
+            "process_peak_bytes": 34045952,
+            "rank_index": null,
+            "frequency_index_seconds": 0
+          }
+        ],
+        "candidate": [
+          {
+            "seconds": 0.4084236000198871,
+            "process_peak_bytes": 34037760,
+            "rank_index": {
+              "builds": 0,
+              "distinct_values": 0,
+              "observations": 0
+            },
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.3817288999562152,
+            "process_peak_bytes": 33370112,
+            "rank_index": {
+              "builds": 0,
+              "distinct_values": 0,
+              "observations": 0
+            },
+            "frequency_index_seconds": 0
+          },
+          {
+            "seconds": 0.43289609998464584,
+            "process_peak_bytes": 34000896,
+            "rank_index": {
+              "builds": 0,
+              "distinct_values": 0,
+              "observations": 0
+            },
+            "frequency_index_seconds": 0
+          }
+        ]
+      },
+      "median_seconds": {
+        "baseline": 0.40806320001138374,
+        "candidate": 0.4084236000198871
+      },
+      "speedup": 0.9991175828025467
+    }
+  }
+}

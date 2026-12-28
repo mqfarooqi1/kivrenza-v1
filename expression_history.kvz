@@ -1,0 +1,19 @@
+define add(a, b) {
+    return a + b
+}
+
+define adjust(x) {
+    return add(x, 10)
+}
+
+define difference from old to new
+    return new - old
+
+base : uncertain = 100 +/- 2
+let multiplier = 2
+let adjusted = base * multiplier
+let unrelated = 9000
+sales = [987654, adjust(adjusted), adjusted + 20, 876543]
+changes = difference across sales
+show changes at 2
+trace expressions

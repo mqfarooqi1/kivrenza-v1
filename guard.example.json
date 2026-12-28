@@ -1,0 +1,10 @@
+{
+  "schema": "kivrenza.strategy-guard/1",
+  "caps": {
+    "morning": "3/10",
+    "evening": "3/10"
+  },
+  "horizon": 100,
+  "margin": "1/10",
+  "risk": "1/20"
+}

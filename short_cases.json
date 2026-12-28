@@ -1,0 +1,50 @@
+[
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\n",
+    0
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis \"North #1\" above 2025?\nchallenge faster by removing up to 2 records\n",
+    0
+  ],
+  [
+    "from \"reversal.csv\"\nask median of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\n",
+    2
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to -1 records\n",
+    4
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 1 record\n",
+    0
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\ntry up to 5 more at 10\n",
+    5
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\n\n# explain\nchallenge faster by deleting up to 2 records\n",
+    6
+  ],
+  [
+    "from \"reversal.csv\"\nask mean of days by year\nis 2026 below 2025?\nwithin clinic\nchallenge faster by removing up to 2 records\n",
+    5
+  ],
+  [
+    "from \"threshold.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\nretain at least 2 records\n",
+    0
+  ],
+  [
+    "from \"threshold.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\nretain at least 0 records\n",
+    5
+  ],
+  [
+    "from \"threshold.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\nretain at least 1.5 records\n",
+    5
+  ],
+  [
+    "from \"threshold.csv\"\nask mean of days by year\nis 2026 below 2025?\nchallenge faster by removing up to 2 records\nretain at least 2 records\nretain at least 1 record\n",
+    6
+  ]
+]

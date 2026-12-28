@@ -1,0 +1,75 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "approval_sha256": "9764cb16828a93aaf420f2ee7b35c390b7583ddc6b7fd8cd3508259a1eef83ce",
+  "certificate_sha256": "a9b97f022fd0cd2a68ac5fae4e764fe94885191c9e15d2f34e9c9dbed208e218",
+  "certificate_bytes": 3399,
+  "winner": {
+    "cost": "8",
+    "expected_margin": "1595/4",
+    "margins": {
+      "normal": "456",
+      "stress": "227"
+    },
+    "mask": 255,
+    "maximin": "227",
+    "selected": [
+      "choice-00",
+      "choice-01",
+      "choice-02",
+      "choice-03",
+      "choice-04",
+      "choice-05",
+      "choice-06",
+      "choice-07"
+    ]
+  },
+  "summary": {
+    "assignments": 4294967296,
+    "counts": {
+      "budget": 24,
+      "floor": 0,
+      "leaf": 1,
+      "objective": 8
+    },
+    "covered_assignments": {
+      "budget": 16777215,
+      "floor": 0,
+      "leaf": 1,
+      "objective": 4278190080
+    },
+    "explicit_leaves": 1,
+    "pruned_assignments": 4294967295,
+    "terminal_nodes": 33,
+    "tree_nodes": 65
+  },
+  "solve_ms": 3.557,
+  "verify_ms": 3.184,
+  "independent_process_without_solver_or_interpreter": true,
+  "fabricated_bound": "rejected",
+  "verified": {
+    "verified": true,
+    "certificate_sha256": "a9b97f022fd0cd2a68ac5fae4e764fe94885191c9e15d2f34e9c9dbed208e218",
+    "status": "optimal",
+    "selected_mask": 255,
+    "summary": {
+      "assignments": 4294967296,
+      "terminal_nodes": 33,
+      "tree_nodes": 65,
+      "counts": {
+        "budget": 24,
+        "floor": 0,
+        "objective": 8,
+        "leaf": 1
+      },
+      "covered_assignments": {
+        "budget": 16777215,
+        "floor": 0,
+        "objective": 4278190080,
+        "leaf": 1
+      },
+      "explicit_leaves": 1,
+      "pruned_assignments": 4294967295
+    }
+  }
+}

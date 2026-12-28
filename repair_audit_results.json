@@ -1,0 +1,89 @@
+{
+  "synthetic": true,
+  "variables": 25,
+  "base_bytes": 112780,
+  "base_solve_seconds": 0.520433,
+  "cases": {
+    "final_baseline": {
+      "summary": {
+        "contexts_reused": 73,
+        "contexts_rebuilt": 0,
+        "root_stages_reused": 1,
+        "root_stages_rebuilt": 0,
+        "work_reused": 2949,
+        "work_rebuilt": 0,
+        "rebuilt_contexts_same_interface": 0,
+        "full_work_records": 2949
+      },
+      "status": "optimal",
+      "maximin": "10",
+      "delta_bytes": 16532,
+      "full_bytes": 112780,
+      "cold_bytes": 112780,
+      "repair_seconds": 1.976678,
+      "independent_check_seconds": 1.667761,
+      "cold_solve_seconds": 0.325486
+    },
+    "redundant_rational_bound": {
+      "summary": {
+        "contexts_reused": 69,
+        "contexts_rebuilt": 4,
+        "root_stages_reused": 1,
+        "root_stages_rebuilt": 0,
+        "work_reused": 2935,
+        "work_rebuilt": 14,
+        "rebuilt_contexts_same_interface": 4,
+        "full_work_records": 2949
+      },
+      "status": "optimal",
+      "maximin": "10",
+      "delta_bytes": 16981,
+      "full_bytes": 112780,
+      "cold_bytes": 112780,
+      "repair_seconds": 1.15586,
+      "independent_check_seconds": 1.335526,
+      "cold_solve_seconds": 0.311128
+    },
+    "material_bound": {
+      "summary": {
+        "contexts_reused": 44,
+        "contexts_rebuilt": 29,
+        "root_stages_reused": 0,
+        "root_stages_rebuilt": 1,
+        "work_reused": 154,
+        "work_rebuilt": 1948,
+        "rebuilt_contexts_same_interface": 1,
+        "full_work_records": 2102
+      },
+      "status": "optimal",
+      "maximin": "10",
+      "delta_bytes": 89279,
+      "full_bytes": 85815,
+      "cold_bytes": 85815,
+      "repair_seconds": 1.070494,
+      "independent_check_seconds": 3.067212,
+      "cold_solve_seconds": 0.573037
+    },
+    "budget": {
+      "summary": {
+        "contexts_reused": 48,
+        "contexts_rebuilt": 25,
+        "root_stages_reused": 0,
+        "root_stages_rebuilt": 1,
+        "work_reused": 168,
+        "work_rebuilt": 2161,
+        "rebuilt_contexts_same_interface": 13,
+        "full_work_records": 2329
+      },
+      "status": "optimal",
+      "maximin": "6",
+      "delta_bytes": 88309,
+      "full_bytes": 85287,
+      "cold_bytes": 85287,
+      "repair_seconds": 2.01068,
+      "independent_check_seconds": 1.929951,
+      "cold_solve_seconds": 0.404437
+    }
+  },
+  "note": "Logical proof-work records are not CPU time. Repair checks old and new full proofs; cold solve time excludes a separate verifier process."
+}

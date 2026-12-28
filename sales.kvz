@@ -1,0 +1,12 @@
+take "sales.csv"
+
+keep revenue > 1000
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+    average = mean(profit)
+}
+
+rank total descending
+reveal

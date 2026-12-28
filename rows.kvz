@@ -1,0 +1,12 @@
+let target = 10
+
+each "appointments.csv" {
+    let extra = days - target
+    reveal year
+    reveal extra
+    when extra > 0 {
+        reveal "Over target"
+    } otherwise {
+        reveal "Within target"
+    }
+}

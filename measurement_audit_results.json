@@ -1,0 +1,335 @@
+{
+  "analytic": [
+    {
+      "axis": "x",
+      "cut": "269/840",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "1/7",
+      "worst_regret": "73/140"
+    },
+    {
+      "axis": "x",
+      "cut": "137/336",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "1/7",
+      "worst_regret": "25/56"
+    },
+    {
+      "axis": "x",
+      "cut": "73/252",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "1/7",
+      "worst_regret": "17/42"
+    },
+    {
+      "axis": "x",
+      "cut": "517/2520",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "1/7",
+      "worst_regret": "209/280"
+    },
+    {
+      "axis": "x",
+      "cut": "295/1008",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "1/7",
+      "worst_regret": "71/112"
+    },
+    {
+      "axis": "x",
+      "cut": "11/63",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "1/7",
+      "worst_regret": "4/7"
+    },
+    {
+      "axis": "x",
+      "cut": "131/360",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "2/3",
+      "worst_regret": "47/60"
+    },
+    {
+      "axis": "x",
+      "cut": "65/144",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "2/3",
+      "worst_regret": "17/24"
+    },
+    {
+      "axis": "x",
+      "cut": "1/3",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "2/3",
+      "worst_regret": "2/3"
+    },
+    {
+      "axis": "x",
+      "cut": "253/1080",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "2/3",
+      "worst_regret": "121/120"
+    },
+    {
+      "axis": "x",
+      "cut": "139/432",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "2/3",
+      "worst_regret": "43/48"
+    },
+    {
+      "axis": "x",
+      "cut": "11/54",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "2/3",
+      "worst_regret": "5/6"
+    },
+    {
+      "axis": "x",
+      "cut": "47/120",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "1",
+      "worst_regret": "19/20"
+    },
+    {
+      "axis": "x",
+      "cut": "23/48",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "1",
+      "worst_regret": "7/8"
+    },
+    {
+      "axis": "x",
+      "cut": "13/36",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "1",
+      "worst_regret": "5/6"
+    },
+    {
+      "axis": "x",
+      "cut": "91/360",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "1",
+      "worst_regret": "47/40"
+    },
+    {
+      "axis": "x",
+      "cut": "49/144",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "1",
+      "worst_regret": "17/16"
+    },
+    {
+      "axis": "x",
+      "cut": "2/9",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "1",
+      "worst_regret": "1"
+    },
+    {
+      "axis": "y",
+      "cut": "269/840",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "1/7",
+      "worst_regret": "73/140"
+    },
+    {
+      "axis": "y",
+      "cut": "137/336",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "1/7",
+      "worst_regret": "25/56"
+    },
+    {
+      "axis": "y",
+      "cut": "73/252",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "1/7",
+      "worst_regret": "17/42"
+    },
+    {
+      "axis": "y",
+      "cut": "517/2520",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "1/7",
+      "worst_regret": "209/280"
+    },
+    {
+      "axis": "y",
+      "cut": "295/1008",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "1/7",
+      "worst_regret": "71/112"
+    },
+    {
+      "axis": "y",
+      "cut": "11/63",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "1/7",
+      "worst_regret": "4/7"
+    },
+    {
+      "axis": "y",
+      "cut": "131/360",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "2/3",
+      "worst_regret": "47/60"
+    },
+    {
+      "axis": "y",
+      "cut": "65/144",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "2/3",
+      "worst_regret": "17/24"
+    },
+    {
+      "axis": "y",
+      "cut": "1/3",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "2/3",
+      "worst_regret": "2/3"
+    },
+    {
+      "axis": "y",
+      "cut": "253/1080",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "2/3",
+      "worst_regret": "121/120"
+    },
+    {
+      "axis": "y",
+      "cut": "139/432",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "2/3",
+      "worst_regret": "43/48"
+    },
+    {
+      "axis": "y",
+      "cut": "11/54",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "2/3",
+      "worst_regret": "5/6"
+    },
+    {
+      "axis": "y",
+      "cut": "47/120",
+      "over": "1/20",
+      "speed": 6,
+      "under": "1/10",
+      "width": "1",
+      "worst_regret": "19/20"
+    },
+    {
+      "axis": "y",
+      "cut": "23/48",
+      "over": "1/8",
+      "speed": 6,
+      "under": "0",
+      "width": "1",
+      "worst_regret": "7/8"
+    },
+    {
+      "axis": "y",
+      "cut": "13/36",
+      "over": "0",
+      "speed": 6,
+      "under": "1/9",
+      "width": "1",
+      "worst_regret": "5/6"
+    },
+    {
+      "axis": "y",
+      "cut": "91/360",
+      "over": "1/20",
+      "speed": 9,
+      "under": "1/10",
+      "width": "1",
+      "worst_regret": "47/40"
+    },
+    {
+      "axis": "y",
+      "cut": "49/144",
+      "over": "1/8",
+      "speed": 9,
+      "under": "0",
+      "width": "1",
+      "worst_regret": "17/16"
+    },
+    {
+      "axis": "y",
+      "cut": "2/9",
+      "over": "0",
+      "speed": 9,
+      "under": "1/9",
+      "width": "1",
+      "worst_regret": "1"
+    }
+  ],
+  "irregular": {
+    "interval_checks": {
+      "abstain": 19,
+      "conditional": 35
+    },
+    "sampled_reports": 2789
+  }
+}

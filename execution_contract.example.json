@@ -1,0 +1,24 @@
+{
+  "limits": {
+    "timeout_ms": 5000,
+    "max_work": 1000,
+    "max_report_bytes": 100000
+  },
+  "requires": [
+    {
+      "id": "appointment-schema",
+      "kind": "csv",
+      "alias": "appointments.csv",
+      "columns": {"year": "integer", "days": "decimal"},
+      "allow_extra": false,
+      "min_rows": 6,
+      "max_rows": 10000,
+      "unique": []
+    }
+  ],
+  "ensures": [
+    {"id": "comparison-holds", "path": "/answers/mean/holds", "op": "eq", "value": true},
+    {"id": "minimum-observations", "path": "/counts/2026", "op": "ge", "value": 4},
+    {"id": "percentile-bound", "path": "/answers/p90/values/2026", "op": "le", "value": "12"}
+  ]
+}

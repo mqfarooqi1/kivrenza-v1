@@ -1,0 +1,111 @@
+{
+  "python": "3.14.10",
+  "platform": "Windows",
+  "rows": 20000,
+  "measures": 31,
+  "data_sha256": "28bc959aca10cebb3b56862d63a5da03b170fcff6d4cb1441f1c67f00a4feb39",
+  "program_sha256": "8b6b54ea18fc29eb72948f4f138db26fb6ffaf03a34ae340851b2b09922cd3cd",
+  "report_sha256": "36a0b12a7b90b9b1c16841821f6b005e0e291018a0d659269384673a5c837e1a",
+  "deterministic_work_units": 61514,
+  "outcomes": {
+    "exact_budget": {
+      "schema": "kivrenza.guarded-run/1",
+      "status": "completed",
+      "reason": "finished",
+      "limits": {
+        "timeout_ms": 30000,
+        "max_work": 61514,
+        "max_report_bytes": 8388608,
+        "max_source_bytes": 1048576
+      },
+      "work": {
+        "limit": 61514,
+        "used": 61514,
+        "by_kind": {
+          "observations": 20000,
+          "distribution_entries": 20000,
+          "fingerprint_parts": 20341,
+          "measures": 31,
+          "search_evaluations": 1142
+        }
+      },
+      "elapsed_ms": 1671.468
+    },
+    "one_unit_short": {
+      "schema": "kivrenza.guarded-run/1",
+      "status": "interrupted",
+      "reason": "work_limit",
+      "limits": {
+        "timeout_ms": 30000,
+        "max_work": 61513,
+        "max_report_bytes": 8388608,
+        "max_source_bytes": 1048576
+      },
+      "work": {
+        "limit": 61513,
+        "used": 61511,
+        "by_kind": {
+          "observations": 20000,
+          "distribution_entries": 20000,
+          "fingerprint_parts": 20338,
+          "measures": 31,
+          "search_evaluations": 1142
+        }
+      },
+      "next_charge": {
+        "kind": "fingerprint_parts",
+        "units": 3
+      },
+      "elapsed_ms": 1744.04
+    },
+    "half_rows": {
+      "schema": "kivrenza.guarded-run/1",
+      "status": "interrupted",
+      "reason": "work_limit",
+      "limits": {
+        "timeout_ms": 30000,
+        "max_work": 10000,
+        "max_report_bytes": 8388608,
+        "max_source_bytes": 1048576
+      },
+      "work": {
+        "limit": 10000,
+        "used": 10000,
+        "by_kind": {
+          "observations": 10000
+        }
+      },
+      "next_charge": {
+        "kind": "observations",
+        "units": 1
+      },
+      "elapsed_ms": 833.513
+    },
+    "tiny_report": {
+      "schema": "kivrenza.guarded-run/1",
+      "status": "interrupted",
+      "reason": "report_limit",
+      "limits": {
+        "timeout_ms": 30000,
+        "max_work": null,
+        "max_report_bytes": 1,
+        "max_source_bytes": 1048576
+      },
+      "work": null,
+      "elapsed_ms": 1492.167
+    },
+    "deadline": {
+      "schema": "kivrenza.guarded-run/1",
+      "status": "interrupted",
+      "reason": "deadline",
+      "limits": {
+        "timeout_ms": 10,
+        "max_work": null,
+        "max_report_bytes": 8388608,
+        "max_source_bytes": 1048576
+      },
+      "work": null,
+      "elapsed_ms": 30.552
+    }
+  }
+}

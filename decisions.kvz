@@ -1,0 +1,17 @@
+import "metrics.kvz"
+
+define percent(rate) {
+    return rate * 100
+}
+
+current : uncertain = 15 +/- 3
+let previous = 20
+let gain = percent(improvement(current, previous))
+confidence : probability = gain > 10
+
+when confidence > 0.80 {
+    reveal "The model clears the threshold."
+} otherwise {
+    reveal "The model does not clear the threshold."
+}
+reveal gain

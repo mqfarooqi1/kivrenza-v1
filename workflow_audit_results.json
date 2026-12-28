@@ -1,0 +1,71 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "verified": {
+    "verified": true,
+    "workflow_sha256": "b6380aeae794c6ed87561db96ace6d3795ef211a64b9865aebeac42cba64c87b",
+    "package_sha256": "fc55523922cf8af6886200b11299069be8ddaf5ec766c7f1929f26f36aa8b370",
+    "stages": 3,
+    "handoff_segments": 3
+  },
+  "repeat_package_identical": true,
+  "independent_process_without_engine": true,
+  "stage_bindings": [
+    {
+      "id": "original",
+      "input": {
+        "alias": "appointments.csv",
+        "bytes": 57,
+        "origin": {
+          "asset": "appointments.csv"
+        },
+        "sha256": "210bd7715b053a3f3965c3bab48cbe2212f5a97905af98a44ae171bfb97ddb84"
+      },
+      "claim_sha256": "a9cbe83903ac6b228c41e9741b0f0acf60789adb74b0aa877932a87b05f84334"
+    },
+    {
+      "id": "group-totals",
+      "input": {
+        "alias": "group_totals.csv",
+        "bytes": 30,
+        "origin": {
+          "sources": [
+            {
+              "claim_sha256": "a9cbe83903ac6b228c41e9741b0f0acf60789adb74b0aa877932a87b05f84334",
+              "stage": "original"
+            }
+          ]
+        },
+        "sha256": "46e532bcc268e87e18799324fa6378f13e056df65b73bee5621da36deaa03180"
+      },
+      "claim_sha256": "4665cc40dd7d946eb58ac03429688ba306aad6fc1f59a0fa257fe5f70d0a10a4"
+    },
+    {
+      "id": "merge",
+      "input": {
+        "alias": "stage_values.csv",
+        "bytes": 48,
+        "origin": {
+          "sources": [
+            {
+              "claim_sha256": "a9cbe83903ac6b228c41e9741b0f0acf60789adb74b0aa877932a87b05f84334",
+              "stage": "original"
+            },
+            {
+              "claim_sha256": "4665cc40dd7d946eb58ac03429688ba306aad6fc1f59a0fa257fe5f70d0a10a4",
+              "stage": "group-totals"
+            }
+          ]
+        },
+        "sha256": "775528bc693540517dbdcb3d590f5bca4ec3f6bd4002b707f3a76877dc6b6ee0"
+      },
+      "claim_sha256": "7427be00bf182d10c581035bf40cbc2c5e122499acb622cf8c700bf509b0da49"
+    }
+  ],
+  "elapsed_ms": [
+    2321.332,
+    2159.064
+  ],
+  "forged_result": "rejected",
+  "failed_final_condition": "contract_postcondition_failed"
+}

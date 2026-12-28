@@ -1,0 +1,9 @@
+take "precision.csv"
+summarise by account {
+    total = sum(amount)
+    average = mean(amount)
+    low = min(amount)
+    high = max(amount)
+}
+rank total descending
+reveal

@@ -1,0 +1,9 @@
+{
+  "action": "request_approval",
+  "boundary_null_probability": "1134503167567529161843261685/1267650600228229401496703205376",
+  "favourable_cases_required": 66,
+  "holdout_counts": 101,
+  "holdout_saving": "11/20",
+  "strategy_cases": 2940,
+  "x_share": "2/5"
+}

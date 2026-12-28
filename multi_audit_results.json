@@ -1,0 +1,345 @@
+{
+  "synthetic": true,
+  "python": "3.14.10",
+  "large_conflict": {
+    "model_sha256": "88bea9042a54f8436c5119ccf98f318446c1bf2f8717e477134d244ecbe060d2",
+    "certificate_bytes": 1578,
+    "solve_seconds": 0.122932,
+    "verify_seconds": 0.001228,
+    "independent_process_verified": true,
+    "forged_cut_rejected": true,
+    "verified": true,
+    "status": "infeasible",
+    "certificate_sha256": "e7cc30c4f4c422a9abd3c0b5e7c46de509d820c83429b393bab25b0482c7bbb7",
+    "winner": null,
+    "core": {
+      "removal_witnesses": {
+        "constraint:xy:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 1,
+          "y": 1,
+          "z": 0
+        },
+        "constraint:xz:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 1,
+          "y": 0,
+          "z": 1
+        },
+        "constraint:yz:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 0,
+          "y": 1,
+          "z": 1
+        },
+        "floor:demand": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "rows": [
+        "constraint:xy:upper",
+        "constraint:xz:upper",
+        "constraint:yz:upper",
+        "floor:demand"
+      ]
+    },
+    "cuts": [
+      {
+        "coefficients": {
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        },
+        "id": "cut:000",
+        "sources": [
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xy:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xz:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:yz:upper"
+          }
+        ],
+        "upper": "1"
+      },
+      {
+        "coefficients": {},
+        "id": "cut:001",
+        "sources": [
+          {
+            "multiplier": "1",
+            "row": "cut:000"
+          },
+          {
+            "multiplier": "1",
+            "row": "floor:demand"
+          }
+        ],
+        "upper": "-1"
+      }
+    ],
+    "summary": {
+      "assignments": 8000048000120000160000120000048000008,
+      "proof_nodes": 1,
+      "nodes": {
+        "split": 0,
+        "tighten": 0,
+        "conflict": 1,
+        "objective": 0,
+        "leaf": 0
+      },
+      "coverage": {
+        "split": 0,
+        "tighten": 0,
+        "conflict": 8000048000120000160000120000048000008,
+        "objective": 0,
+        "leaf": 0
+      },
+      "explicit_leaves": 0,
+      "excluded_by_propagation": 0,
+      "pruned_assignments": 8000048000120000160000120000048000008,
+      "derived_cuts": 2,
+      "certificate_nodes": 3
+    }
+  },
+  "small_comparison": {
+    "model_sha256": "6b9a3976e0df9dcb4293d203a6be803a4455ed6abb95c9b55a1cba1243c77099",
+    "certificate_bytes": 1476,
+    "solve_seconds": 0.014014,
+    "verify_seconds": 0.001229,
+    "independent_process_verified": true,
+    "forged_cut_rejected": true,
+    "verified": true,
+    "status": "infeasible",
+    "certificate_sha256": "4890e77905929497f5094e4bb494d2d224cfa79addec4296b01cc7f4d60c5c07",
+    "winner": null,
+    "core": {
+      "removal_witnesses": {
+        "constraint:xy:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 1,
+          "y": 1,
+          "z": 0
+        },
+        "constraint:xz:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 1,
+          "y": 0,
+          "z": 1
+        },
+        "constraint:yz:upper": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 0,
+          "y": 1,
+          "z": 1
+        },
+        "floor:demand": {
+          "a-free00": 0,
+          "a-free01": 0,
+          "a-free02": 0,
+          "a-free03": 0,
+          "a-free04": 0,
+          "a-free05": 0,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "rows": [
+        "constraint:xy:upper",
+        "constraint:xz:upper",
+        "constraint:yz:upper",
+        "floor:demand"
+      ]
+    },
+    "cuts": [
+      {
+        "coefficients": {
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        },
+        "id": "cut:000",
+        "sources": [
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xy:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xz:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:yz:upper"
+          }
+        ],
+        "upper": "1"
+      },
+      {
+        "coefficients": {},
+        "id": "cut:001",
+        "sources": [
+          {
+            "multiplier": "1",
+            "row": "cut:000"
+          },
+          {
+            "multiplier": "1",
+            "row": "floor:demand"
+          }
+        ],
+        "upper": "-1"
+      }
+    ],
+    "summary": {
+      "assignments": 512,
+      "proof_nodes": 1,
+      "nodes": {
+        "split": 0,
+        "tighten": 0,
+        "conflict": 1,
+        "objective": 0,
+        "leaf": 0
+      },
+      "coverage": {
+        "split": 0,
+        "tighten": 0,
+        "conflict": 512,
+        "objective": 0,
+        "leaf": 0
+      },
+      "explicit_leaves": 0,
+      "excluded_by_propagation": 0,
+      "pruned_assignments": 512,
+      "derived_cuts": 2,
+      "certificate_nodes": 3
+    },
+    "previous": {
+      "certificate_bytes": 34392,
+      "proof_nodes": 511,
+      "solve_seconds": 0.120331
+    }
+  },
+  "optimal_comparison": {
+    "model_sha256": "a8c437bd52d1d95a4c313c409eaf9b0b6f4bf772501b6ccf8431b84439f8a84e",
+    "certificate_bytes": 1436,
+    "solve_seconds": 0.00318,
+    "verify_seconds": 0.00101,
+    "independent_process_verified": true,
+    "forged_cut_rejected": true,
+    "verified": true,
+    "status": "optimal",
+    "certificate_sha256": "847ed3ddf55fea9d3cc256db3006fc0461e7304cdfd73cd5678b191e6c9ad8c6",
+    "winner": {
+      "cost": "0",
+      "expected_margin": "1",
+      "margins": {
+        "demand": "1"
+      },
+      "maximin": "1",
+      "values": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    },
+    "core": null,
+    "cuts": [
+      {
+        "coefficients": {
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        },
+        "id": "cut:000",
+        "sources": [
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xy:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:xz:upper"
+          },
+          {
+            "multiplier": "1/2",
+            "row": "constraint:yz:upper"
+          }
+        ],
+        "upper": "1"
+      }
+    ],
+    "summary": {
+      "assignments": 8,
+      "proof_nodes": 10,
+      "nodes": {
+        "split": 3,
+        "tighten": 3,
+        "conflict": 0,
+        "objective": 1,
+        "leaf": 3
+      },
+      "coverage": {
+        "split": 0,
+        "tighten": 4,
+        "conflict": 0,
+        "objective": 1,
+        "leaf": 3
+      },
+      "explicit_leaves": 3,
+      "excluded_by_propagation": 4,
+      "pruned_assignments": 5,
+      "derived_cuts": 1,
+      "certificate_nodes": 11
+    },
+    "previous": {
+      "certificate_bytes": 1165,
+      "proof_nodes": 10,
+      "solve_seconds": 0.001985
+    }
+  }
+}

@@ -1,0 +1,9 @@
+take "reminders.csv"
+
+investigate reminder affects completed
+consider history
+
+compare observed with alternative
+explain assumptions
+test sensitivity
+visualise evidence

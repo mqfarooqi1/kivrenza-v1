@@ -1,0 +1,7 @@
+from "paired.csv"
+follow people by patient_id
+compare mean days by year between 2025 and 2026
+lower is better
+show who improved
+challenge the conclusion by removing up to 2 people
+retain at least 2 people

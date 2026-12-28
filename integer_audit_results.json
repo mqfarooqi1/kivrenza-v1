@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "python": "3.14.10",
+  "model_sha256": "7b355fc8e372900920258dcb86393bac51efd90faf1fe101e750507558145606",
+  "certificate_bytes": 12601,
+  "solve_seconds": 0.218371,
+  "verify_seconds": 0.039044,
+  "independent_process_verified": true,
+  "tamper_rejected": [
+    "split",
+    "objective"
+  ],
+  "verified": true,
+  "status": "optimal",
+  "certificate_sha256": "f43f10f81f5680b9be0fc01edf0d4fa0e900eef41d74f098e7643a7b2e08b097",
+  "winner": {
+    "cost": "12",
+    "expected_margin": "839/4",
+    "margins": {
+      "normal": "240",
+      "stress": "119"
+    },
+    "maximin": "119",
+    "values": {
+      "a-enable": 1,
+      "q00": 10,
+      "q01": 0,
+      "q02": 0,
+      "q03": 0,
+      "q04": 0,
+      "q05": 0,
+      "q06": 0,
+      "q07": 0,
+      "q08": 0,
+      "q09": 0,
+      "q10": 0,
+      "q11": 0
+    }
+  },
+  "summary": {
+    "assignments": 6276856753442,
+    "tree_nodes": 191,
+    "terminal_nodes": 96,
+    "explicit_leaves": 2,
+    "counts": {
+      "resource": 88,
+      "floor": 0,
+      "objective": 6,
+      "leaf": 2
+    },
+    "covered_assignments": {
+      "resource": 3164365801320,
+      "floor": 0,
+      "objective": 3112490952120,
+      "leaf": 2
+    },
+    "pruned_assignments": 6276856753440
+  }
+}

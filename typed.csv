@@ -1,0 +1,7 @@
+order_id,region,amount,units,ordered,contact
+001,North,12.50,1,2024-02-29,a@example.org
+002,West,3.999,1.5,2025-02-29,bad
+003,North,10,2,2026-01-01,c@example.org
+003,South,20,3,2026-02-01,d@example.org
+004,West,,101,2026-01-01,e@example.org
+005,North,0.10,2,2026-03-01,f@example.org

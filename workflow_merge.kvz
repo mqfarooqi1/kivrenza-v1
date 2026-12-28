@@ -1,0 +1,3 @@
+from "stage_values.csv"
+ask mean, sum of total by year
+is 2026 below 2025?

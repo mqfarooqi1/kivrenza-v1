@@ -1,0 +1,12 @@
+take "sales.csv"
+derive profit = revenue - cost
+
+achieve profit >= 5000 {
+    adjust revenue
+    adjust cost
+    limit change to 20%
+}
+
+find smallest change
+explain solution
+visualise alternatives

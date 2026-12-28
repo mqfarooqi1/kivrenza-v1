@@ -1,0 +1,10 @@
+take "sales.csv"
+derive profit = revenue - cost
+
+summarise by region {
+    total = sum(profit)
+}
+rank total descending
+explain ranking
+test stability
+reveal

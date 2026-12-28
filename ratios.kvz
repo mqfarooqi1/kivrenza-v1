@@ -1,0 +1,4 @@
+define ratio(part, whole) {
+    require whole > 0
+    return part / whole
+}

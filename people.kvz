@@ -1,0 +1,6 @@
+from "visits.csv"
+ask mean of days by year
+is 2026 below 2025?
+challenge faster by removing up to 2 people
+identify people by patient_id
+retain at least 2 people

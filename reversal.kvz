@@ -1,0 +1,14 @@
+use "reversal.csv"
+group by year
+
+claim faster {
+    mean(days["2026"]) < mean(days["2025"])
+}
+
+challenge faster {
+    allow removal
+    budget 2 records
+}
+
+show first reversal
+replay reversal

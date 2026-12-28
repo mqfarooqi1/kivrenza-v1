@@ -1,0 +1,8 @@
+take "exchange.csv"
+keep amount is present
+summarise by account {
+    total = sum(amount)
+    average = mean(amount)
+}
+rank total descending
+reveal totals

@@ -1,0 +1,8 @@
+use "appointments.csv"
+group by year
+claim faster {
+    median(days["2026"]) < median(days["2025"])
+}
+breakpoint faster {
+    add up to 10 records at 40
+}

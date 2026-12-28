@@ -1,0 +1,6 @@
+import "ratios.kvz"
+
+define percent_of(part, whole) {
+    require part >= 0
+    return 100 * ratio(part, whole)
+}

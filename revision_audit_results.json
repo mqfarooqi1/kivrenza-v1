@@ -1,0 +1,659 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "early_cutoff": {
+    "certificate_sha256": "5d8f182fd1640d717e0de824192097f4f16c4cbbf6046219e832c88108689ddd",
+    "before": {
+      "package_sha256": "c8e40490e814be8a298dd319a3ac349dc214321239f3b725095400cb7c89a9c4",
+      "workflow_sha256": "0efaad2dccc4303fb717d221d1d0cab06d672ee90e18535dfc260dbf1544f46b"
+    },
+    "after": {
+      "package_sha256": "1818a232742e20d1b255755a2b5f065467119e9983769172dab7ee84cfbdc2b8",
+      "workflow_sha256": "a1afae786dedf5bb9e60c631fa6fe0461ae9ba77121e1d768022e13ce6121302"
+    },
+    "stages": [
+      {
+        "id": "group-totals",
+        "changed_sections": [
+          "lineage"
+        ],
+        "evaluation_changes": [],
+        "reuse_eligible": true,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 1,
+              "before": 1,
+              "delta": 0
+            },
+            "2026": {
+              "after": 1,
+              "before": 1,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "max",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": true,
+          "values_changed": []
+        }
+      },
+      {
+        "id": "merge",
+        "changed_sections": [
+          "lineage"
+        ],
+        "evaluation_changes": [],
+        "reuse_eligible": true,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            },
+            "2026": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "sum",
+              "values": {
+                "2025": {
+                  "after": "40",
+                  "before": "40",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": false,
+          "values_changed": []
+        }
+      },
+      {
+        "id": "original",
+        "changed_sections": [
+          "input",
+          "result"
+        ],
+        "evaluation_changes": [
+          "input"
+        ],
+        "reuse_eligible": false,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            },
+            "2026": {
+              "after": 4,
+              "before": 4,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "trial_minimum": {
+                "after": 2,
+                "before": 2,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "median",
+              "trial_minimum": {
+                "after": 4,
+                "before": 4,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "p90",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "116/5",
+                  "before": "108/5",
+                  "delta": "8/5"
+                },
+                "2026": {
+                  "after": "57/5",
+                  "before": "57/5",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": true,
+          "values_changed": [
+            "p90"
+          ]
+        }
+      }
+    ]
+  },
+  "propagating_change": {
+    "certificate_sha256": "2cf7811333390e3e9402bc5f255748366b8f39a232926664a30339e4efd3d8de",
+    "before": {
+      "package_sha256": "c8e40490e814be8a298dd319a3ac349dc214321239f3b725095400cb7c89a9c4",
+      "workflow_sha256": "0efaad2dccc4303fb717d221d1d0cab06d672ee90e18535dfc260dbf1544f46b"
+    },
+    "after": {
+      "package_sha256": "b9a1efaaef20fc9080cf12dac98e0bac214f3de25238758c9b26dcfbef0d5af5",
+      "workflow_sha256": "d7b58de6a3a141fc35ca47788229ed531d27b4af7b53b230c90d087b90299690"
+    },
+    "stages": [
+      {
+        "id": "group-totals",
+        "changed_sections": [
+          "input",
+          "lineage",
+          "result"
+        ],
+        "evaluation_changes": [
+          "input"
+        ],
+        "reuse_eligible": false,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 1,
+              "before": 1,
+              "delta": 0
+            },
+            "2026": {
+              "after": 1,
+              "before": 1,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "max",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "21",
+                  "before": "20",
+                  "delta": "1"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "21",
+                  "before": "20",
+                  "delta": "1"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": true,
+          "values_changed": [
+            "max",
+            "mean"
+          ]
+        }
+      },
+      {
+        "id": "merge",
+        "changed_sections": [
+          "input",
+          "lineage",
+          "result"
+        ],
+        "evaluation_changes": [
+          "input"
+        ],
+        "reuse_eligible": false,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            },
+            "2026": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "values": {
+                "2025": {
+                  "after": "21",
+                  "before": "20",
+                  "delta": "1"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "sum",
+              "values": {
+                "2025": {
+                  "after": "42",
+                  "before": "40",
+                  "delta": "2"
+                },
+                "2026": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": false,
+          "values_changed": [
+            "mean",
+            "sum"
+          ]
+        }
+      },
+      {
+        "id": "original",
+        "changed_sections": [
+          "input",
+          "result"
+        ],
+        "evaluation_changes": [
+          "input"
+        ],
+        "reuse_eligible": false,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            },
+            "2026": {
+              "after": 4,
+              "before": 4,
+              "delta": 0
+            }
+          },
+          "disagreement_after": false,
+          "disagreement_before": false,
+          "holds_changed": [],
+          "measures": [
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "mean",
+              "trial_minimum": {
+                "after": 3,
+                "before": 2,
+                "delta": 1
+              },
+              "values": {
+                "2025": {
+                  "after": "21",
+                  "before": "20",
+                  "delta": "1"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "median",
+              "trial_minimum": {
+                "after": 4,
+                "before": 4,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "21",
+                  "before": "20",
+                  "delta": "1"
+                },
+                "2026": {
+                  "after": "10",
+                  "before": "10",
+                  "delta": "0"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "p90",
+              "trial_minimum": {
+                "after": 1,
+                "before": 1,
+                "delta": 0
+              },
+              "values": {
+                "2025": {
+                  "after": "109/5",
+                  "before": "108/5",
+                  "delta": "1/5"
+                },
+                "2026": {
+                  "after": "57/5",
+                  "before": "57/5",
+                  "delta": "0"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": true,
+          "values_changed": [
+            "mean",
+            "median",
+            "p90"
+          ]
+        }
+      }
+    ]
+  },
+  "truth_transition": {
+    "certificate_sha256": "184ad6bf24f03c1cfe26941e3539dcb0a01a5160ca91ec7e4d48912c7a317f38",
+    "before": {
+      "package_sha256": "51d4ab6b2ac6d9d506dbb9d8c56ac9115c98d86ae9286d16a39b54f265d177d6",
+      "workflow_sha256": "efc2171acdb65d986ff3c7bb9c9158e3a904eb27d59217d6a2cfc32a37d62b72"
+    },
+    "after": {
+      "package_sha256": "532a07ceed225bf6086645097c6911b2533eec5031f2e545658b417633b199f6",
+      "workflow_sha256": "7d60aba5ca1c6ad7ddc265ec027bda9c7efd8d2d7890a624b38e94a1cd26aec2"
+    },
+    "stages": [
+      {
+        "id": "original",
+        "changed_sections": [
+          "input",
+          "result"
+        ],
+        "evaluation_changes": [
+          "input"
+        ],
+        "reuse_eligible": false,
+        "comparison": {
+          "added_measures": [],
+          "comparable": true,
+          "counts": {
+            "2025": {
+              "after": 2,
+              "before": 2,
+              "delta": 0
+            },
+            "2026": {
+              "after": 4,
+              "before": 4,
+              "delta": 0
+            }
+          },
+          "disagreement_after": true,
+          "disagreement_before": false,
+          "holds_changed": [
+            "mean",
+            "p90"
+          ],
+          "measures": [
+            {
+              "holds_after": false,
+              "holds_before": true,
+              "measure": "mean",
+              "trial_minimum": {
+                "after": 0,
+                "before": 2,
+                "delta": -2
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "28",
+                  "before": "10",
+                  "delta": "18"
+                }
+              }
+            },
+            {
+              "holds_after": true,
+              "holds_before": true,
+              "measure": "median",
+              "trial_minimum": {
+                "after": 2,
+                "before": 4,
+                "delta": -2
+              },
+              "values": {
+                "2025": {
+                  "after": "20",
+                  "before": "20",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "11",
+                  "before": "10",
+                  "delta": "1"
+                }
+              }
+            },
+            {
+              "holds_after": false,
+              "holds_before": true,
+              "measure": "p90",
+              "trial_minimum": {
+                "after": 0,
+                "before": 1,
+                "delta": -1
+              },
+              "values": {
+                "2025": {
+                  "after": "108/5",
+                  "before": "108/5",
+                  "delta": "0"
+                },
+                "2026": {
+                  "after": "298/5",
+                  "before": "57/5",
+                  "delta": "241/5"
+                }
+              }
+            }
+          ],
+          "removed_measures": [],
+          "trial_comparable": true,
+          "values_changed": [
+            "mean",
+            "median",
+            "p90"
+          ]
+        }
+      }
+    ]
+  },
+  "fresh_process_without_interpreter": true,
+  "forged_change": "rejected"
+}

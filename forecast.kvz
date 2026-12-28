@@ -1,0 +1,13 @@
+take "monthly_sales.csv"
+observe revenue over month
+
+detect trend
+detect seasonality
+identify anomalies
+
+forecast next 12 months {
+    confidence 95%
+}
+
+explain forecast
+visualise future

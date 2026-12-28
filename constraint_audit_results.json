@@ -1,0 +1,118 @@
+{
+  "synthetic": true,
+  "python": "3.14.10",
+  "conflict": {
+    "model_sha256": "e076bb41a4b84617dc9ec3b3654f725d695021e5f1aa38f31ddc18b680142f3b",
+    "certificate_bytes": 982,
+    "solve_seconds": 0.008661,
+    "verify_seconds": 0.00234,
+    "independent_process_verified": true,
+    "forged_tightening_rejected": true,
+    "verified": true,
+    "status": "infeasible",
+    "certificate_sha256": "57d867212e8b8c184e8a040409d8735bf1678920fd64f0f2515b30709fa09ff2",
+    "winner": null,
+    "core": {
+      "removal_witnesses": {
+        "budget": {
+          "enable": 1,
+          "quantity": 6
+        },
+        "constraint:activation:upper": {
+          "enable": 0,
+          "quantity": 6
+        },
+        "positive:demand": {
+          "enable": 0,
+          "quantity": 0
+        }
+      },
+      "rows": [
+        "budget",
+        "constraint:activation:upper",
+        "positive:demand"
+      ]
+    },
+    "summary": {
+      "assignments": 2000002,
+      "proof_nodes": 4,
+      "nodes": {
+        "split": 0,
+        "tighten": 3,
+        "conflict": 1,
+        "objective": 0,
+        "leaf": 0
+      },
+      "coverage": {
+        "split": 0,
+        "tighten": 2000001,
+        "conflict": 1,
+        "objective": 0,
+        "leaf": 0
+      },
+      "explicit_leaves": 0,
+      "excluded_by_propagation": 2000001,
+      "pruned_assignments": 2000002
+    },
+    "forged_removal_witness_rejected": true
+  },
+  "allocation": {
+    "model_sha256": "7b355fc8e372900920258dcb86393bac51efd90faf1fe101e750507558145606",
+    "certificate_bytes": 8561,
+    "solve_seconds": 0.236536,
+    "verify_seconds": 0.032005,
+    "independent_process_verified": true,
+    "forged_tightening_rejected": true,
+    "verified": true,
+    "status": "optimal",
+    "certificate_sha256": "90c10fcac27f1ff74f79fa0ea9ea21ab39cb04c0831fdd316b146b26e75cc3ac",
+    "winner": {
+      "cost": "12",
+      "expected_margin": "839/4",
+      "margins": {
+        "normal": "240",
+        "stress": "119"
+      },
+      "maximin": "119",
+      "values": {
+        "a-enable": 1,
+        "q00": 10,
+        "q01": 0,
+        "q02": 0,
+        "q03": 0,
+        "q04": 0,
+        "q05": 0,
+        "q06": 0,
+        "q07": 0,
+        "q08": 0,
+        "q09": 0,
+        "q10": 0,
+        "q11": 0
+      }
+    },
+    "core": null,
+    "summary": {
+      "assignments": 6276856753442,
+      "proof_nodes": 79,
+      "nodes": {
+        "split": 7,
+        "tighten": 64,
+        "conflict": 0,
+        "objective": 6,
+        "leaf": 2
+      },
+      "coverage": {
+        "split": 0,
+        "tighten": 4409186397846,
+        "conflict": 0,
+        "objective": 1867670355594,
+        "leaf": 2
+      },
+      "explicit_leaves": 2,
+      "excluded_by_propagation": 4409186397846,
+      "pruned_assignments": 6276856753440
+    },
+    "previous_proof_nodes": 191,
+    "previous_certificate_bytes": 12601
+  }
+}

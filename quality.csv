@@ -1,0 +1,8 @@
+customer_id,age,email,income
+001,35,alex@example.org,60000
+002,42,sam@example.org,55000
+002,121,,-10
+003,29, ,45000
+004,unknown,pat@example.org,50000
+005,0,lee@example.org,0
+006,120,kim@example.org,35000

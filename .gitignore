@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.zip
+.venv/
+/.kvz-release-*/
+build/
+dist/
+*.egg-info/
+
+# Local collection walkthrough outputs (may contain sensitive evidence).
+/comparison.review.json
+/removal.review.json
+/series.review.json
+/review.json
+
+# Local selective-disclosure walkthrough (private key and review).
+/review.private-key.json
+/review.disclosure.json
+
+# Portable evidence walkthrough output.
+/answer.json
+/reversal.review.json

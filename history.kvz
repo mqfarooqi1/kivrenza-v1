@@ -1,0 +1,14 @@
+define difference from old to new
+    return new - old
+
+define growth from previous to current
+    require previous != 0
+    return difference(previous, current) / previous * 100
+
+sales = [100, 120, 132, 165]
+rates = growth across sales
+
+shifts = difference across rates
+show shifts
+explain origin
+trace dependencies

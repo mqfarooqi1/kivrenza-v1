@@ -1,0 +1,15 @@
+take "quality.csv"
+
+expect {
+    customer_id unique
+    age between 0 and 120
+    email present
+    income >= 0
+}
+
+on failure {
+    explain
+    quarantine
+}
+
+reveal

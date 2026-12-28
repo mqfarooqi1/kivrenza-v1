@@ -1,0 +1,11 @@
+use "sensitivity.csv"
+group by year
+claim faster {
+    mean(days["2026"]) < mean(days["2025"])
+}
+challenge faster {
+    missing between 0 and 22
+    measurement error up to 3
+    allow removal
+    budget 5 records
+}

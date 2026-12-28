@@ -1,0 +1,908 @@
+{
+  "platform": "Windows",
+  "python": "3.14.10",
+  "policy": {
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "schema": "kivrenza.robust-decision-plan/1",
+    "spec": {
+      "constraints": {
+        "max_cost": "3",
+        "min_margin": "1",
+        "require_holds": true
+      },
+      "costs": {
+        "adapt": "1",
+        "buffer": "2"
+      },
+      "decisions": [
+        "adapt",
+        "buffer"
+      ],
+      "limits": {
+        "max_certificate_bytes": 100000,
+        "timeout_ms": 120000
+      },
+      "objectives": [
+        "maximin",
+        "minimax_regret",
+        "expected_margin",
+        "min_cost"
+      ],
+      "uncertainties": [
+        "demand"
+      ],
+      "weights": [
+        {
+          "enabled": [],
+          "weight": "3/4"
+        },
+        {
+          "enabled": [
+            "demand"
+          ],
+          "weight": "1/4"
+        }
+      ]
+    }
+  },
+  "robust": {
+    "candidates": [
+      {
+        "comparison_to_selected": {
+          "candidate": "2",
+          "criterion": "maximin",
+          "selected": "6",
+          "status": "inferior"
+        },
+        "decision_mask": 0,
+        "dominated_by": [],
+        "enabled": [],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "7/2",
+          "maximin": "2",
+          "min_cost": "0",
+          "minimax_regret": "8"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "8",
+            "scenario_mask": 0,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "8",
+            "regret": "4",
+            "scenario_mask": 4,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 1,
+        "dominated_by": [],
+        "enabled": [
+          "adapt"
+        ],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "4",
+          "maximin": "-2",
+          "min_cost": "1",
+          "minimax_regret": "14"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 1,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": false,
+            "margin": "-2",
+            "regret": "14",
+            "scenario_mask": 5,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "-2",
+            "code": "margin_floor",
+            "limit": "1",
+            "uncertainty_mask": 4
+          },
+          {
+            "code": "claim_false",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "selected"
+        },
+        "decision_mask": 2,
+        "dominated_by": [],
+        "enabled": [
+          "buffer"
+        ],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "15/2",
+          "maximin": "6",
+          "min_cost": "2",
+          "minimax_regret": "4"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 2,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "12",
+            "regret": "0",
+            "scenario_mask": 6,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "candidate": "2",
+          "criterion": "maximin",
+          "selected": "6",
+          "status": "inferior"
+        },
+        "decision_mask": 3,
+        "dominated_by": [],
+        "enabled": [
+          "adapt",
+          "buffer"
+        ],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "8",
+          "maximin": "2",
+          "min_cost": "3",
+          "minimax_regret": "10"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "10",
+            "regret": "0",
+            "scenario_mask": 3,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "10",
+            "scenario_mask": 7,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      }
+    ],
+    "decision_sha256": "2b9a3fa01886b601a7439aacef7b173c001e5643f44ef5166390bb39774de8fc",
+    "experiment_certificate_sha256": "3c590178017ea1c97ff1c19a936045be3737dc02dde8093db9c527ce524a7b89",
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "objectives": [
+      "maximin",
+      "minimax_regret",
+      "expected_margin",
+      "min_cost"
+    ],
+    "optimal_masks": [
+      2
+    ],
+    "pareto_frontier": [
+      0,
+      2,
+      3
+    ],
+    "ranking": [
+      2,
+      0,
+      3
+    ],
+    "schema": "kivrenza.robust-decision-certificate/1",
+    "selected_mask": 2,
+    "status": "optimal",
+    "target": {
+      "measure": "sum",
+      "stage": "decision"
+    },
+    "target_query": {
+      "field": "value",
+      "group": "group",
+      "operator": "<",
+      "reference": "A",
+      "target": "B"
+    },
+    "uncertainty": [
+      {
+        "enabled": [],
+        "mask": 0,
+        "oracle_margin": "10",
+        "oracle_masks": [
+          3
+        ],
+        "weight": "3/4"
+      },
+      {
+        "enabled": [
+          "demand"
+        ],
+        "mask": 4,
+        "oracle_margin": "12",
+        "oracle_masks": [
+          2
+        ],
+        "weight": "1/4"
+      }
+    ]
+  },
+  "expected_value_policy": {
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "schema": "kivrenza.robust-decision-plan/1",
+    "spec": {
+      "constraints": {
+        "max_cost": "3",
+        "min_margin": "1",
+        "require_holds": true
+      },
+      "costs": {
+        "adapt": "1",
+        "buffer": "2"
+      },
+      "decisions": [
+        "adapt",
+        "buffer"
+      ],
+      "limits": {
+        "max_certificate_bytes": 100000,
+        "timeout_ms": 120000
+      },
+      "objectives": [
+        "expected_margin",
+        "min_cost"
+      ],
+      "uncertainties": [
+        "demand"
+      ],
+      "weights": [
+        {
+          "enabled": [],
+          "weight": "3/4"
+        },
+        {
+          "enabled": [
+            "demand"
+          ],
+          "weight": "1/4"
+        }
+      ]
+    }
+  },
+  "expected_value": {
+    "candidates": [
+      {
+        "comparison_to_selected": {
+          "candidate": "7/2",
+          "criterion": "expected_margin",
+          "selected": "8",
+          "status": "inferior"
+        },
+        "decision_mask": 0,
+        "dominated_by": [],
+        "enabled": [],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "7/2",
+          "maximin": "2",
+          "min_cost": "0",
+          "minimax_regret": "8"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "8",
+            "scenario_mask": 0,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "8",
+            "regret": "4",
+            "scenario_mask": 4,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 1,
+        "dominated_by": [],
+        "enabled": [
+          "adapt"
+        ],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "4",
+          "maximin": "-2",
+          "min_cost": "1",
+          "minimax_regret": "14"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 1,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": false,
+            "margin": "-2",
+            "regret": "14",
+            "scenario_mask": 5,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "-2",
+            "code": "margin_floor",
+            "limit": "1",
+            "uncertainty_mask": 4
+          },
+          {
+            "code": "claim_false",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "candidate": "15/2",
+          "criterion": "expected_margin",
+          "selected": "8",
+          "status": "inferior"
+        },
+        "decision_mask": 2,
+        "dominated_by": [],
+        "enabled": [
+          "buffer"
+        ],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "15/2",
+          "maximin": "6",
+          "min_cost": "2",
+          "minimax_regret": "4"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 2,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "12",
+            "regret": "0",
+            "scenario_mask": 6,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "selected"
+        },
+        "decision_mask": 3,
+        "dominated_by": [],
+        "enabled": [
+          "adapt",
+          "buffer"
+        ],
+        "feasible": true,
+        "metrics": {
+          "expected_margin": "8",
+          "maximin": "2",
+          "min_cost": "3",
+          "minimax_regret": "10"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "10",
+            "regret": "0",
+            "scenario_mask": 3,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "10",
+            "scenario_mask": 7,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      }
+    ],
+    "decision_sha256": "18d79cfab45e754db261c507fd6d9034e61be3908c8f75a58153b7d17c6fc7eb",
+    "experiment_certificate_sha256": "3c590178017ea1c97ff1c19a936045be3737dc02dde8093db9c527ce524a7b89",
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "objectives": [
+      "expected_margin",
+      "min_cost"
+    ],
+    "optimal_masks": [
+      3
+    ],
+    "pareto_frontier": [
+      0,
+      2,
+      3
+    ],
+    "ranking": [
+      3,
+      2,
+      0
+    ],
+    "schema": "kivrenza.robust-decision-certificate/1",
+    "selected_mask": 3,
+    "status": "optimal",
+    "target": {
+      "measure": "sum",
+      "stage": "decision"
+    },
+    "target_query": {
+      "field": "value",
+      "group": "group",
+      "operator": "<",
+      "reference": "A",
+      "target": "B"
+    },
+    "uncertainty": [
+      {
+        "enabled": [],
+        "mask": 0,
+        "oracle_margin": "10",
+        "oracle_masks": [
+          3
+        ],
+        "weight": "3/4"
+      },
+      {
+        "enabled": [
+          "demand"
+        ],
+        "mask": 4,
+        "oracle_margin": "12",
+        "oracle_masks": [
+          2
+        ],
+        "weight": "1/4"
+      }
+    ]
+  },
+  "infeasible_policy": {
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "schema": "kivrenza.robust-decision-plan/1",
+    "spec": {
+      "constraints": {
+        "max_cost": "3",
+        "min_margin": "20",
+        "require_holds": true
+      },
+      "costs": {
+        "adapt": "1",
+        "buffer": "2"
+      },
+      "decisions": [
+        "adapt",
+        "buffer"
+      ],
+      "limits": {
+        "max_certificate_bytes": 100000,
+        "timeout_ms": 120000
+      },
+      "objectives": [
+        "maximin",
+        "minimax_regret",
+        "expected_margin",
+        "min_cost"
+      ],
+      "uncertainties": [
+        "demand"
+      ],
+      "weights": [
+        {
+          "enabled": [],
+          "weight": "3/4"
+        },
+        {
+          "enabled": [
+            "demand"
+          ],
+          "weight": "1/4"
+        }
+      ]
+    }
+  },
+  "infeasible": {
+    "candidates": [
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 0,
+        "dominated_by": [],
+        "enabled": [],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "7/2",
+          "maximin": "2",
+          "min_cost": "0",
+          "minimax_regret": "8"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "8",
+            "scenario_mask": 0,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "8",
+            "regret": "4",
+            "scenario_mask": 4,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "2",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 0
+          },
+          {
+            "actual": "8",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 1,
+        "dominated_by": [],
+        "enabled": [
+          "adapt"
+        ],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "4",
+          "maximin": "-2",
+          "min_cost": "1",
+          "minimax_regret": "14"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 1,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": false,
+            "margin": "-2",
+            "regret": "14",
+            "scenario_mask": 5,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "6",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 0
+          },
+          {
+            "actual": "-2",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 4
+          },
+          {
+            "code": "claim_false",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 2,
+        "dominated_by": [],
+        "enabled": [
+          "buffer"
+        ],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "15/2",
+          "maximin": "6",
+          "min_cost": "2",
+          "minimax_regret": "4"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "6",
+            "regret": "4",
+            "scenario_mask": 2,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "12",
+            "regret": "0",
+            "scenario_mask": 6,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "6",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 0
+          },
+          {
+            "actual": "12",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          0
+        ],
+        "worst_regret_masks": [
+          0
+        ]
+      },
+      {
+        "comparison_to_selected": {
+          "status": "infeasible"
+        },
+        "decision_mask": 3,
+        "dominated_by": [],
+        "enabled": [
+          "adapt",
+          "buffer"
+        ],
+        "feasible": false,
+        "metrics": {
+          "expected_margin": "8",
+          "maximin": "2",
+          "min_cost": "3",
+          "minimax_regret": "10"
+        },
+        "scenarios": [
+          {
+            "holds": true,
+            "margin": "10",
+            "regret": "0",
+            "scenario_mask": 3,
+            "uncertainty_mask": 0,
+            "weight": "3/4"
+          },
+          {
+            "holds": true,
+            "margin": "2",
+            "regret": "10",
+            "scenario_mask": 7,
+            "uncertainty_mask": 4,
+            "weight": "1/4"
+          }
+        ],
+        "violations": [
+          {
+            "actual": "10",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 0
+          },
+          {
+            "actual": "2",
+            "code": "margin_floor",
+            "limit": "20",
+            "uncertainty_mask": 4
+          }
+        ],
+        "worst_case_masks": [
+          4
+        ],
+        "worst_regret_masks": [
+          4
+        ]
+      }
+    ],
+    "decision_sha256": "b2676fdcee78120c8808e639dc415935aad8091614cc562c2c6deae28a0625c3",
+    "experiment_certificate_sha256": "3c590178017ea1c97ff1c19a936045be3737dc02dde8093db9c527ce524a7b89",
+    "experiment_sha256": "68b5bbbd4f722591e5f00f0b7b72a21c6c3e1497c27cae438117a49bc593e6a2",
+    "objectives": [
+      "maximin",
+      "minimax_regret",
+      "expected_margin",
+      "min_cost"
+    ],
+    "optimal_masks": [],
+    "pareto_frontier": [],
+    "ranking": [],
+    "schema": "kivrenza.robust-decision-certificate/1",
+    "selected_mask": null,
+    "status": "infeasible",
+    "target": {
+      "measure": "sum",
+      "stage": "decision"
+    },
+    "target_query": {
+      "field": "value",
+      "group": "group",
+      "operator": "<",
+      "reference": "A",
+      "target": "B"
+    },
+    "uncertainty": [
+      {
+        "enabled": [],
+        "mask": 0,
+        "oracle_margin": "10",
+        "oracle_masks": [
+          3
+        ],
+        "weight": "3/4"
+      },
+      {
+        "enabled": [
+          "demand"
+        ],
+        "mask": 4,
+        "oracle_margin": "12",
+        "oracle_masks": [
+          2
+        ],
+        "weight": "1/4"
+      }
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "certificate_sha256": "67c4fce82919e1e4ac6038fec56598ecdaf19823759ab3f3e39541373bc4400a",
+    "status": "optimal",
+    "selected_mask": 2,
+    "candidates": 4
+  },
+  "independent_process_without_interpreter": true,
+  "forged_selection": "rejected"
+}

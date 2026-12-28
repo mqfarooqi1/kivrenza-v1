@@ -1,0 +1,423 @@
+{
+  "variables": [
+    {
+      "id": "a00",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a01",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "a02",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a03",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "a04",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a05",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "a06",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a07",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "a08",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a09",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "a10",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "a11",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b00",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b01",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b02",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b03",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b04",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b05",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b06",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b07",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b08",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b09",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b10",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    },
+    {
+      "id": "b11",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "2",
+        "stress": "0"
+      }
+    },
+    {
+      "id": "b12",
+      "kind": "binary",
+      "lower": 0,
+      "upper": 1,
+      "cost": "1",
+      "effects": {
+        "normal": "0",
+        "stress": "2"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "normal",
+      "baseline": "0",
+      "weight": "1/2",
+      "floor": "0",
+      "require_positive": false
+    },
+    {
+      "id": "stress",
+      "baseline": "0",
+      "weight": "1/2",
+      "floor": "0",
+      "require_positive": false
+    }
+  ],
+  "constraints": [
+    {
+      "id": "tri00",
+      "coefficients": {
+        "a00": "1",
+        "b00": "1",
+        "b01": "1"
+      },
+      "min": null,
+      "max": "11/10"
+    },
+    {
+      "id": "tri01",
+      "coefficients": {
+        "a01": "1",
+        "b01": "1",
+        "b02": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri02",
+      "coefficients": {
+        "a02": "1",
+        "b02": "1",
+        "b03": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri03",
+      "coefficients": {
+        "a03": "1",
+        "b03": "1",
+        "b04": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri04",
+      "coefficients": {
+        "a04": "1",
+        "b04": "1",
+        "b05": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri05",
+      "coefficients": {
+        "a05": "1",
+        "b05": "1",
+        "b06": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri06",
+      "coefficients": {
+        "a06": "1",
+        "b06": "1",
+        "b07": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri07",
+      "coefficients": {
+        "a07": "1",
+        "b07": "1",
+        "b08": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri08",
+      "coefficients": {
+        "a08": "1",
+        "b08": "1",
+        "b09": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri09",
+      "coefficients": {
+        "a09": "1",
+        "b09": "1",
+        "b10": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri10",
+      "coefficients": {
+        "a10": "1",
+        "b10": "1",
+        "b11": "1"
+      },
+      "min": null,
+      "max": "1"
+    },
+    {
+      "id": "tri11",
+      "coefficients": {
+        "a11": "1",
+        "b11": "1",
+        "b12": "1"
+      },
+      "min": null,
+      "max": "1"
+    }
+  ],
+  "budget": "10",
+  "limits": {
+    "timeout_ms": 120000,
+    "max_nodes": 20000,
+    "max_proof_bytes": 1000000
+  }
+}

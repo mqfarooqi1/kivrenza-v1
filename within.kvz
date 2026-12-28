@@ -1,0 +1,4 @@
+from "clinics.csv"
+ask mean, median of days by year
+is 2026 below 2025?
+within clinic at least 2 each

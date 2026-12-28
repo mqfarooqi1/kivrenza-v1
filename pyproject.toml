@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kivrenza-lang-prototype"
+version = "1.0.0"
+requires-python = ">=3.10"
+description = "Test statistical claims and compare uncertain scenarios"
+readme = "README.md"
+license = "LicenseRef-Kivrenza-Private"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+vector = ["numpy>=1.24"]
+arrow = ["pyarrow>=15"]
+duckdb = ["duckdb>=1.0"]
+postgres = ["psycopg[binary]>=3.1"]
+data = ["pyarrow>=15", "duckdb>=1.0", "psycopg[binary]>=3.1"]
+
+[project.scripts]
+kivrenza = "kivrenza:main"
+kivrenza-verify = "kivrenza_verify:main"
+kivrenza-provenance-verify = "kivrenza_provenance_verify:main"
+kivrenza-comparison-verify = "kivrenza_comparison_verify:main"
+kivrenza-audit = "kivrenza_audit:main"
+kivrenza-collection = "kivrenza_collection:main"
+kivrenza-disclosure = "kivrenza_disclosure:main"
+kivrenza-play = "kivrenza_play:main"
+kivrenza-capabilities = "kvz_capabilities:main"
+kivrenza-contract = "kvz_execution_contract:main"
+kivrenza-workflow = "kvz_workflow:main"
+kivrenza-revision = "kvz_revision:main"
+kivrenza-counterfactual = "kvz_counterfactual:main"
+kivrenza-decision = "kvz_decision:main"
+kivrenza-optimize = "kvz_optimize:main"
+kivrenza-optimize-verify = "kvz_optimize_verify:main"
+kivrenza-integer = "kvz_integer:main"
+kivrenza-integer-verify = "kvz_integer_verify:main"
+kivrenza-constraint = "kvz_constraint:main"
+kivrenza-constraint-verify = "kvz_constraint_verify:main"
+kivrenza-multi = "kvz_multi:main"
+kivrenza-multi-verify = "kvz_multi_verify:main"
+kivrenza-decompose = "kvz_decompose:main"
+kivrenza-decompose-verify = "kvz_decompose_verify:main"
+kivrenza-separator = "kvz_separator:main"
+kivrenza-separator-verify = "kvz_separator_verify:main"
+kivrenza-junction = "kvz_junction:main"
+kivrenza-junction-verify = "kvz_junction_verify:main"
+kivrenza-repair = "kvz_repair:main"
+kivrenza-repair-verify = "kvz_repair_verify:main"
+kivrenza-sensitivity = "kvz_sensitivity:main"
+kivrenza-sensitivity-verify = "kvz_sensitivity_verify:main"
+kivrenza-regions = "kvz_regions:main"
+kivrenza-regions-verify = "kvz_regions_verify:main"
+kivrenza-strategy = "kvz_strategy:main"
+kivrenza-strategy-verify = "kvz_strategy_verify:main"
+kivrenza-shift = "kvz_shift:main"
+kivrenza-shift-verify = "kvz_shift_verify:main"
+kivrenza-cost = "kvz_cost:main"
+kivrenza-cost-verify = "kvz_cost_verify:main"
+kivrenza-sequential = "kvz_sequential:main"
+kivrenza-sequential-verify = "kvz_sequential_verify:main"
+kivrenza-precision = "kvz_precision:main"
+kivrenza-precision-verify = "kvz_precision_verify:main"
+kivrenza-adaptive = "kvz_adaptive:main"
+kivrenza-adaptive-verify = "kvz_adaptive_verify:main"
+kivrenza-regret = "kvz_regret:main"
+kivrenza-regret-verify = "kvz_regret_verify:main"
+kivrenza-resilience = "kvz_resilience:main"
+kivrenza-resilience-verify = "kvz_resilience_verify:main"
+
+
+[tool.setuptools]
+include-package-data = false
+packages = ["kivrenza_play"]
+py-modules = ["kivrenza", "kvz_paired", "kvz_removal", "kvz_probability", "kvz_worlds", "kvz_challenge", "kvz_effect", "kvz_data", "kvz_ask", "kvz_within", "kvz_explore", "kvz_language", "kvz_pipeline", "kvz_source", "kvz_contract", "kvz_simulate", "kvz_goal", "kvz_investigate", "kvz_forecast", "kvz_learn", "kvz_profile", "kvz_stream", "kvz_tables", "kvz_index", "kvz_performance", "kvz_rank", "kvz_budget", "kvz_guard", "kvz_capabilities", "kvz_execution_contract", "kvz_workflow", "kvz_revision", "kvz_counterfactual", "kvz_decision", "kvz_optimize", "kvz_optimize_verify", "kvz_integer", "kvz_integer_verify", "kvz_constraint", "kvz_constraint_verify", "kvz_multi", "kvz_multi_verify", "kvz_decompose", "kvz_decompose_verify", "kvz_separator", "kvz_separator_verify", "kvz_junction", "kvz_junction_verify", "kvz_repair", "kvz_repair_verify", "kvz_sensitivity", "kvz_sensitivity_verify", "kvz_region_geometry", "kvz_regions", "kvz_regions_verify", "kvz_resilience", "kvz_resilience_verify", "kvz_regret", "kvz_regret_verify", "kvz_adaptive", "kvz_adaptive_verify", "kvz_precision", "kvz_precision_verify", "kvz_sequential", "kvz_sequential_verify", "kvz_cost", "kvz_cost_verify", "kvz_shift", "kvz_shift_verify", "kvz_strategy", "kvz_strategy_verify", "kvz_strategy_explain", "kvz_strategy_explain_verify", "kvz_strategy_outcomes", "kvz_batch", "kivrenza_verify", "kivrenza_provenance_verify", "kivrenza_comparison_verify", "kivrenza_audit", "kivrenza_collection", "kivrenza_disclosure", "kivrenza_evidence", "kvz_frontend"]
+
+[tool.setuptools.package-data]
+kivrenza_play = ["*.css", "*.html", "*.js", "gallery.json", "docs/*.css", "docs/*.js", "docs/*.html", "docs/*.png"]

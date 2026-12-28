@@ -1,0 +1,4 @@
+from "threshold.csv"
+ask mean of days by year
+is 2026 below 2025?
+challenge faster by removing up to 2 records

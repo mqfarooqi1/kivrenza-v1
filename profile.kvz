@@ -1,0 +1,14 @@
+take "activity.csv"
+
+understand data {
+    discover structure
+    detect missing
+    identify duplicates
+    discover relationships
+    detect anomalies
+    assess quality
+}
+
+explain findings
+suggest improvements
+visualise profile

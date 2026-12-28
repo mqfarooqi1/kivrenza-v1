@@ -1,0 +1,17 @@
+{
+  "name": "kivrenza-language",
+  "displayName": "Kivrenza Language",
+  "description": "Edit Kivrenza statistical claims, worlds and uncertainty models.",
+  "publisher": "mqfarooqi1",
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {"vscode": "^1.85.0"},
+  "categories": ["Programming Languages"],
+  "activationEvents": ["onLanguage:kivrenza"],
+  "main": "./extension.js",
+  "capabilities": {"untrustedWorkspaces": {"supported": true}},
+  "contributes": {
+    "languages": [{"id":"kivrenza","aliases":["Kivrenza","kivrenza"],"extensions":[".kvz"],"configuration":"./language.json"}],
+    "grammars": [{"language":"kivrenza","scopeName":"source.kivrenza","path":"./grammar.json"}]
+  }
+}

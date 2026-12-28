@@ -1,0 +1,31 @@
+{
+  "members": [
+    {
+      "id": "baseline",
+      "file": "comparison.review.json",
+      "bindings": {
+        "program": "question",
+        "csv": "observations"
+      },
+      "depends_on": []
+    },
+    {
+      "id": "sensitivity",
+      "file": "removal.review.json",
+      "bindings": {
+        "csv": "observations"
+      },
+      "depends_on": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "series",
+      "file": "series.review.json",
+      "bindings": {
+        "program": "model"
+      },
+      "depends_on": []
+    }
+  ]
+}
